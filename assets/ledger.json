@@ -3133,6 +3133,30 @@
    "regression": false
   },
   {
+   "repo": "fonttools/fonttools",
+   "number": 4465,
+   "merged": "2026-11-27",
+   "title": "[feaLib] Set OS/2 family class, subscript, superscript and strikeout fields",
+   "lines": 90,
+   "size": "S",
+   "area": "tooling & libraries",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6180,
+   "merged": "2026-11-27",
+   "title": "fix(llm): preserve RoPE fields in vLLM scaling overrides",
+   "lines": 541,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
    "repo": "xorbitsai/inference",
    "number": 6194,
    "merged": "2026-11-27",
