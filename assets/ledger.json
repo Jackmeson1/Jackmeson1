@@ -3167,6 +3167,90 @@
    "severity": 3,
    "reach": 2,
    "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5234,
+   "merged": "2026-11-29",
+   "title": "fix(watermark): honor auto mask for generated images",
+   "lines": 24,
+   "size": "S",
+   "area": "image & video",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5235,
+   "merged": "2026-11-29",
+   "title": "fix(chat): run uploaded scripts off the event loop",
+   "lines": 45,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5236,
+   "merged": "2026-11-29",
+   "title": "fix(offload): release pinned cpu weights on model unload",
+   "lines": 30,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5237,
+   "merged": "2026-11-29",
+   "title": "fix(video): remove rejected containers from lossless codec presets",
+   "lines": 47,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6225,
+   "merged": "2026-11-29",
+   "title": "fix(video): return HTTP 400 for invalid LTX-2.5 requests",
+   "lines": 639,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6228,
+   "merged": "2026-11-30",
+   "title": "fix(api): use the selected replica's tool capability for chat completions",
+   "lines": 675,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6232,
+   "merged": "2026-11-30",
+   "title": "fix(rerank): return 400 for invalid Nemotron documents and queries",
+   "lines": 284,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
   }
  ]
 }
