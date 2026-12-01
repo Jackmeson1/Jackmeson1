@@ -3251,6 +3251,78 @@
    "severity": 2,
    "reach": 2,
    "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5240,
+   "merged": "2026-12-01",
+   "title": "fix(chat): preserve generation metadata when saving result images",
+   "lines": 51,
+   "size": "S",
+   "area": "image & video",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5241,
+   "merged": "2026-12-01",
+   "title": "fix(chat): accept width and height in video context",
+   "lines": 41,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5242,
+   "merged": "2026-12-01",
+   "title": "fix(chat): redact server file paths before persisting messages",
+   "lines": 62,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6239,
+   "merged": "2026-12-01",
+   "title": "fix(api): reject oversized OpenTelemetry settings integers",
+   "lines": 481,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6244,
+   "merged": "2026-12-01",
+   "title": "fix(image): return 400 for invalid modular image size and count",
+   "lines": 88,
+   "size": "S",
+   "area": "multimodal models",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6248,
+   "merged": "2026-12-01",
+   "title": "fix(api): reject invalid catalog selectors with HTTP 400",
+   "lines": 93,
+   "size": "S",
+   "area": "inference engines",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
   }
  ]
 }
