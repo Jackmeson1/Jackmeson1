@@ -3323,6 +3323,78 @@
    "severity": 2,
    "reach": 2,
    "regression": false
+  },
+  {
+   "repo": "punkpeye/fastmcp",
+   "number": 583,
+   "merged": "2026-12-02",
+   "title": "fix(auth): forward client S256 PKCE upstream",
+   "lines": 393,
+   "size": "M",
+   "area": "tooling & libraries",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5247,
+   "merged": "2026-12-02",
+   "title": "fix(exr): preserve chromaticities in saved images",
+   "lines": 65,
+   "size": "S",
+   "area": "image & video",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5249,
+   "merged": "2026-12-02",
+   "title": "fix(api): report failed video encodes",
+   "lines": 122,
+   "size": "M",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6264,
+   "merged": "2026-12-02",
+   "title": "fix(image): validate LightOnOCR-3 prompt types",
+   "lines": 75,
+   "size": "S",
+   "area": "multimodal models",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6271,
+   "merged": "2026-12-02",
+   "title": "fix(api): return 409 when cancelling a settled launch",
+   "lines": 157,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6274,
+   "merged": "2026-12-02",
+   "title": "fix(api): reject oversized system settings integers",
+   "lines": 554,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
   }
  ]
 }
