@@ -3395,6 +3395,114 @@
    "severity": 2,
    "reach": 2,
    "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5250,
+   "merged": "2026-12-03",
+   "title": "fix(video): correct colour shifts in vp8 and three avi presets",
+   "lines": 48,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5251,
+   "merged": "2026-12-03",
+   "title": "fix(chat): return recent messages when opening or restoring a session",
+   "lines": 35,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5252,
+   "merged": "2026-12-03",
+   "title": "fix(chat): preserve concurrent session draft edits",
+   "lines": 151,
+   "size": "M",
+   "area": "image & video",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5253,
+   "merged": "2026-12-03",
+   "title": "fix(api): return 500 when the selected model fails to load",
+   "lines": 41,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5254,
+   "merged": "2026-12-03",
+   "title": "fix(chat): honor the current image format when saving results",
+   "lines": 28,
+   "size": "S",
+   "area": "image & video",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6281,
+   "merged": "2026-12-03",
+   "title": "fix(api): save literal asterisks in OTLP API keys",
+   "lines": 212,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6286,
+   "merged": "2026-12-03",
+   "title": "fix(api): cap OpenTelemetry settings at JavaScript's safe integer limit",
+   "lines": 714,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6290,
+   "merged": "2026-12-03",
+   "title": "fix(api): return 400 for invalid flexible inference bodies",
+   "lines": 80,
+   "size": "S",
+   "area": "inference engines",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6292,
+   "merged": "2026-12-03",
+   "title": "fix(audio): return client errors for invalid speech forms",
+   "lines": 116,
+   "size": "M",
+   "area": "multimodal models",
+   "severity": 2,
+   "reach": 2,
+   "regression": false
   }
  ]
 }
