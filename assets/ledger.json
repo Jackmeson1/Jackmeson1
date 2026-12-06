@@ -3671,6 +3671,18 @@
    "severity": 3,
    "reach": 2,
    "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6356,
+   "merged": "2026-12-06",
+   "title": "fix(decision): match cache engines to registered versions",
+   "lines": 302,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
   }
  ]
 }
