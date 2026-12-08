@@ -5819,6 +5819,42 @@
    "severity": 3,
    "reach": 2,
    "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5272,
+   "merged": "2026-12-08",
+   "title": "fix(api): omit scheduler entries without constructors",
+   "lines": 32,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5273,
+   "merged": "2026-12-08",
+   "title": "fix(postprocess): assemble DCC output at the upscaled size",
+   "lines": 80,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6393,
+   "merged": "2026-12-08",
+   "title": "fix(audio): restore English-only Whisper transcription",
+   "lines": 119,
+   "size": "M",
+   "area": "multimodal models",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
   }
  ]
 }
