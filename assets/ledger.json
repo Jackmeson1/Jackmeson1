@@ -3733,6 +3733,18 @@
    "regression": false
   },
   {
+   "repo": "fonttools/fonttools",
+   "number": 4504,
+   "merged": "2026-12-08",
+   "title": "[cffLib] Keep the final CFF2 subroutine token when removing hints",
+   "lines": 111,
+   "size": "M",
+   "area": "tooling & libraries",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
    "repo": "vladmandic/sdnext",
    "number": 5272,
    "merged": "2026-12-08",
@@ -3757,6 +3769,30 @@
    "regression": false
   },
   {
+   "repo": "vllm-project/semantic-router",
+   "number": 8222,
+   "merged": "2026-12-08",
+   "title": "[Bug] Preserve finish reasons for buffered Chat alternatives",
+   "lines": 183,
+   "size": "M",
+   "area": "gateway & routing",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vllm-project/semantic-router",
+   "number": 8296,
+   "merged": "2026-12-08",
+   "title": "[Bug] Honor max_retries for remote embedding deployments",
+   "lines": 167,
+   "size": "M",
+   "area": "gateway & routing",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
    "repo": "xorbitsai/inference",
    "number": 6393,
    "merged": "2026-12-08",
@@ -3765,6 +3801,78 @@
    "size": "M",
    "area": "multimodal models",
    "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6400,
+   "merged": "2026-12-08",
+   "title": "fix(llm): list text-only GGUF caches after restart",
+   "lines": 201,
+   "size": "M",
+   "area": "inference engines",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5277,
+   "merged": "2026-12-09",
+   "title": "fix(chat): preserve concurrent edits during snapshot operations",
+   "lines": 185,
+   "size": "M",
+   "area": "image & video",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5278,
+   "merged": "2026-12-09",
+   "title": "fix(prompt): preserve separators around escaped brackets in native prompts",
+   "lines": 204,
+   "size": "M",
+   "area": "image & video",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5280,
+   "merged": "2026-12-09",
+   "title": "fix(api): read raw PUT upload bodies on the request loop",
+   "lines": 69,
+   "size": "S",
+   "area": "image & video",
+   "severity": 3,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5281,
+   "merged": "2026-12-09",
+   "title": "fix(styles): honor false in style extras",
+   "lines": 91,
+   "size": "S",
+   "area": "image & video",
+   "severity": 4,
+   "reach": 2,
+   "regression": false
+  },
+  {
+   "repo": "vllm-project/semantic-router",
+   "number": 8338,
+   "merged": "2026-12-09",
+   "title": "[Bug] Respect each remote embedding deployment's request policy",
+   "lines": 144,
+   "size": "M",
+   "area": "gateway & routing",
+   "severity": 4,
    "reach": 2,
    "regression": false
   }
