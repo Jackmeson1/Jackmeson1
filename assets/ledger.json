@@ -6,11 +6,7 @@
    "merged": "2026-10-09",
    "title": "[Bug] Fix runtime download status for nested and Hugging Face models",
    "lines": 239,
-   "size": "M",
-   "area": "storage & downloads",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -18,11 +14,7 @@
    "merged": "2026-10-10",
    "title": "[Bug] Start a download for a model directory with no tracked files",
    "lines": 40,
-   "size": "S",
-   "area": "storage & downloads",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -30,11 +22,7 @@
    "merged": "2026-10-10",
    "title": "[Bug] Treat an omitted role replicas as zero in RoleSet status",
    "lines": 72,
-   "size": "S",
-   "area": "orchestration",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -42,11 +30,7 @@
    "merged": "2026-10-10",
    "title": "[Bug] Admit user RPM on the counter's incremented value",
    "lines": 139,
-   "size": "M",
-   "area": "gateway & routing",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -54,11 +38,7 @@
    "merged": "2026-10-10",
    "title": "[Bug] Skip nested folder markers in S3 and GCS artifact downloads",
    "lines": 115,
-   "size": "M",
-   "area": "storage & downloads",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -66,11 +46,7 @@
    "merged": "2026-10-11",
    "title": "[Bug] Validate RoleSet update budgets before running role syncers",
    "lines": 96,
-   "size": "S",
-   "area": "orchestration",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -78,11 +54,7 @@
    "merged": "2026-10-11",
    "title": "[Bug] Disable the HPA scaling direction whose max rate is 1",
    "lines": 51,
-   "size": "S",
-   "area": "autoscaling",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -90,11 +62,7 @@
    "merged": "2026-10-11",
    "title": "[Bug] Raise ModelNotFoundError when an S3/TOS model source has no objects",
    "lines": 79,
-   "size": "S",
-   "area": "storage & downloads",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "vllm-project/semantic-router",
@@ -102,11 +70,7 @@
    "merged": "2026-10-11",
    "title": "[Bug] Apply each language rule's effective threshold",
    "lines": 197,
-   "size": "M",
-   "area": "gateway & routing",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "gpustack/gpustack",
@@ -114,11 +78,7 @@
    "merged": "2026-10-12",
    "title": "fix(mindie): apply NPU_MEMORY_FRACTION when the flag is omitted",
    "lines": 17,
-   "size": "S",
-   "area": "deployment config",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "gpustack/gpustack",
@@ -126,11 +86,7 @@
    "merged": "2026-10-12",
    "title": "fix(mindie): write token and e2e timeouts into the generated config",
    "lines": 58,
-   "size": "S",
-   "area": "deployment config",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -138,11 +94,7 @@
    "merged": "2026-10-12",
    "title": "[Bug] Use external and domain totals in APA",
    "lines": 132,
-   "size": "M",
-   "area": "autoscaling",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -150,11 +102,7 @@
    "merged": "2026-10-12",
    "title": "[Bug] Use supported keys in the APA samples",
    "lines": 28,
-   "size": "S",
-   "area": "autoscaling",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/semantic-router",
@@ -162,11 +110,7 @@
    "merged": "2026-10-12",
    "title": "[Bug] Return PII and security results for batch task_type \"all\"",
    "lines": 584,
-   "size": "M",
-   "area": "gateway & routing",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "morluto/rea",
@@ -174,11 +118,7 @@
    "merged": "2026-10-13",
    "title": "fix(cli)!: keep a selected JSON null in --filter-output output",
    "lines": 37,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -186,11 +126,7 @@
    "merged": "2026-10-13",
    "title": "[Bug] Treat a TOS v1 prefix with children as a directory",
    "lines": 84,
-   "size": "S",
-   "area": "storage & downloads",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -198,11 +134,7 @@
    "merged": "2026-10-13",
    "title": "[Bug] Persist RayClusterFleet pause/resume conditions via the status subresource",
    "lines": 342,
-   "size": "M",
-   "area": "orchestration",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -210,11 +142,7 @@
    "merged": "2026-10-13",
    "title": "[Bug] Return Files metadata timestamps as aware UTC for S3, TOS and local storage",
    "lines": 237,
-   "size": "M",
-   "area": "storage & downloads",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -222,11 +150,7 @@
    "merged": "2026-10-13",
    "title": "[Bug] [API] Avoid retrying Redis inflight admission and track local fallbacks",
    "lines": 434,
-   "size": "M",
-   "area": "gateway & routing",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -234,11 +158,7 @@
    "merged": "2026-10-13",
    "title": "[Bug] Keep a TOS v1 exact object with bare siblings a file",
    "lines": 57,
-   "size": "S",
-   "area": "storage & downloads",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -246,11 +166,7 @@
    "merged": "2026-10-13",
    "title": "[Bug] Migrate v0.7.0 local batch-metastore jobs to the batchjob/ layout at startup",
    "lines": 381,
-   "size": "M",
-   "area": "batch API",
-   "regression": true,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -258,11 +174,7 @@
    "merged": "2026-10-14",
    "title": "Keep the null-safe equals operator when ST09 swaps operands",
    "lines": 36,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -270,11 +182,7 @@
    "merged": "2026-10-14",
    "title": "[Bug] Requeue RayClusterFleet reconciles for the progress deadline check",
    "lines": 495,
-   "size": "M",
-   "area": "orchestration",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -282,11 +190,7 @@
    "merged": "2026-10-14",
    "title": "[Bug] Record a Batch cancellation accepted before the runtime session starts",
    "lines": 173,
-   "size": "M",
-   "area": "batch API",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -294,11 +198,7 @@
    "merged": "2026-10-14",
    "title": "[Bug] Keep chart tracing off by default",
    "lines": 10,
-   "size": "S",
-   "area": "deployment config",
-   "regression": true,
-   "severity": 2,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -306,11 +206,7 @@
    "merged": "2026-10-15",
    "title": "[Bug] Accept a Batch cancellation while a live driver validates the input",
    "lines": 153,
-   "size": "M",
-   "area": "batch API",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -318,11 +214,7 @@
    "merged": "2026-10-15",
    "title": "fix(router): treat chat_template_kwargs.thinking as enable_thinking",
    "lines": 96,
-   "size": "S",
-   "area": "streaming & requests",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -330,11 +222,7 @@
    "merged": "2026-10-15",
    "title": "fix(supervisor): roll back earlier shards when a sharded launch fails",
    "lines": 184,
-   "size": "M",
-   "area": "orchestration",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -342,11 +230,7 @@
    "merged": "2026-10-15",
    "title": "fix(llm): keep text around DeepSeek V3.1, V3.2 and V4 tool calls without streaming",
    "lines": 188,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -354,11 +238,7 @@
    "merged": "2026-10-16",
    "title": "Fix start-window knock-in puts in the partial-time barrier engine",
    "lines": 78,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -366,11 +246,7 @@
    "merged": "2026-10-16",
    "title": "[Feat] Ask a client of a waking ModelClaim to retry after 3 s",
    "lines": 132,
-   "size": "M",
-   "area": "gateway & routing",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/guidellm",
@@ -378,11 +254,7 @@
    "merged": "2026-10-16",
    "title": "Pass rampup_duration to constant sweep steps",
    "lines": 44,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -390,11 +262,7 @@
    "merged": "2026-10-16",
    "title": "fix(core): record token metrics for non-streaming completions",
    "lines": 164,
-   "size": "M",
-   "area": "streaming & requests",
-   "regression": false,
-   "severity": 4,
-   "reach": 3
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -402,11 +270,7 @@
    "merged": "2026-10-16",
    "title": "fix(vllm): keep the caller's stop and stop_token_ids for reasoning models",
    "lines": 97,
-   "size": "S",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -414,11 +278,7 @@
    "merged": "2026-10-16",
    "title": "fix(sglang): keep the final usage and finish reason when the last stream event adds no text",
    "lines": 183,
-   "size": "M",
-   "area": "streaming & requests",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -426,11 +286,7 @@
    "merged": "2026-10-16",
    "title": "fix(api): abort non-streaming vLLM requests when the client disconnects",
    "lines": 497,
-   "size": "M",
-   "area": "streaming & requests",
-   "regression": false,
-   "severity": 3,
-   "reach": 3
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -438,11 +294,7 @@
    "merged": "2026-10-16",
    "title": "fix(transformers): build batching attention masks for left-padded inputs",
    "lines": 102,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -450,11 +302,7 @@
    "merged": "2026-10-16",
    "title": "fix(transformers): keep a batch running when one request is aborted",
    "lines": 389,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -462,11 +310,7 @@
    "merged": "2026-10-16",
    "title": "fix(transformers): use greedy decoding for Qwen2-VL at temperature 0",
    "lines": 191,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -474,11 +318,7 @@
    "merged": "2026-10-16",
    "title": "fix(audio): stop capping Whisper transcriptions at 128 new tokens",
    "lines": 108,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 4,
-   "reach": 3
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -486,11 +326,7 @@
    "merged": "2026-10-16",
    "title": "fix(transformers): honour max_tokens for Qwen Omni and skip audio when streaming",
    "lines": 111,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -498,11 +334,7 @@
    "merged": "2026-10-17",
    "title": "fix(virtualenv): keep the parent huggingface-hub for diffusers models",
    "lines": 65,
-   "size": "S",
-   "area": "deployment config",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -510,11 +342,7 @@
    "merged": "2026-10-17",
    "title": "fix(transformers): honour request thinking settings in direct-chat reasoning output",
    "lines": 194,
-   "size": "M",
-   "area": "streaming & requests",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -522,11 +350,7 @@
    "merged": "2026-10-18",
    "title": "Keep subquery and row-constructor parentheses in ST08 fixes",
    "lines": 36,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -534,11 +358,7 @@
    "merged": "2026-10-18",
    "title": "Load the --stdin-filename config in render",
    "lines": 33,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -546,11 +366,7 @@
    "merged": "2026-10-18",
    "title": "[Bug] Cap a ModelClaim's KV limit at its engine's startup KV capacity",
    "lines": 1468,
-   "size": "M",
-   "area": "orchestration",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -558,11 +374,7 @@
    "merged": "2026-10-18",
    "title": "fix(transformers): enforce the launch context_length on multimodal direct chat",
    "lines": 281,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -570,11 +382,7 @@
    "merged": "2026-10-18",
    "title": "fix(model): use diffusers 0.35.2 for the specs pinned to 0.35.1",
    "lines": 117,
-   "size": "M",
-   "area": "deployment config",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -582,11 +390,7 @@
    "merged": "2026-10-18",
    "title": "fix(transformers): enforce the launch context_length on Gemma 3 and MiniCPM-V 4.6",
    "lines": 41,
-   "size": "S",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -594,11 +398,7 @@
    "merged": "2026-10-18",
    "title": "fix(transformers): enforce the launch context_length on Ovis 2 and DeepSeek-VL2",
    "lines": 71,
-   "size": "S",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -606,11 +406,7 @@
    "merged": "2026-10-18",
    "title": "fix(transformers): enforce the launch context_length on Qwen Omni",
    "lines": 183,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "gpustack/gpustack",
@@ -618,11 +414,7 @@
    "merged": "2026-10-19",
    "title": "fix(sglang): omit removed n-gram flags and warn on ignored bounds",
    "lines": 106,
-   "size": "M",
-   "area": "deployment config",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -630,11 +422,7 @@
    "merged": "2026-10-19",
    "title": "Price YoY optionlets fixing within one lag of the vol base date with volatility",
    "lines": 91,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -642,11 +430,7 @@
    "merged": "2026-10-19",
    "title": "Keep the terminal exercise in tree engines when the grid rounds below maturity",
    "lines": 244,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -654,11 +438,7 @@
    "merged": "2026-10-19",
    "title": "[Bug] Use SGLang's priority=\"\" queue totals instead of a per-priority series",
    "lines": 178,
-   "size": "M",
-   "area": "autoscaling",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -666,11 +446,7 @@
    "merged": "2026-10-19",
    "title": "[Bug] Keep a saved startup KV ceiling across a transient identity-read failure",
    "lines": 399,
-   "size": "M",
-   "area": "orchestration",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -678,11 +454,7 @@
    "merged": "2026-10-19",
    "title": "[Bug] Avoid success metrics for incomplete canceled requests",
    "lines": 259,
-   "size": "M",
-   "area": "gateway & routing",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -690,11 +462,7 @@
    "merged": "2026-10-19",
    "title": "fix(transformers): return text-only replies for Qwen3-Omni-Thinking non-streaming chat",
    "lines": 78,
-   "size": "S",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -702,11 +470,7 @@
    "merged": "2026-10-19",
    "title": "fix(vllm): pass images to vLLM for audio + vision models such as Gemma 4",
    "lines": 108,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -714,11 +478,7 @@
    "merged": "2026-10-19",
    "title": "fix(transformers): pass the audio to the Qwen2-Audio processor",
    "lines": 85,
-   "size": "S",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -726,11 +486,7 @@
    "merged": "2026-10-19",
    "title": "fix(transformers): enforce the launch context_length on Qwen2-Audio",
    "lines": 125,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -738,11 +494,7 @@
    "merged": "2026-10-20",
    "title": "Return zero theta for American options exercised at the root of the tree",
    "lines": 167,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -750,11 +502,7 @@
    "merged": "2026-10-20",
    "title": "Handle degenerate correlations in `BivariateCumulativeNormalDistributionDr78`",
    "lines": 155,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -762,11 +510,7 @@
    "merged": "2026-10-20",
    "title": "Price double knock-outs struck outside the corridor in the analytic engine",
    "lines": 112,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -774,11 +518,7 @@
    "merged": "2026-10-20",
    "title": "Keep aliases used in WINDOW and other SELECT clauses (AL05)",
    "lines": 181,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -786,11 +526,7 @@
    "merged": "2026-10-20",
    "title": "fix(offload): reset balanced-offload state when clearing model caches",
    "lines": 4,
-   "size": "S",
-   "area": "image & video",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -798,11 +534,7 @@
    "merged": "2026-10-20",
    "title": "fix(vllm): support Xavier KV transfer configuration on vLLM 0.32",
    "lines": 70,
-   "size": "S",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -810,11 +542,7 @@
    "merged": "2026-10-20",
    "title": "fix(vllm): respect checkpoint quantization for fp8 models",
    "lines": 181,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -822,11 +550,7 @@
    "merged": "2026-10-20",
    "title": "fix(vllm): honor tool_choice none in chat requests",
    "lines": 88,
-   "size": "S",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -834,11 +558,7 @@
    "merged": "2026-10-21",
    "title": "fix(api): list registered settings at their defaults in GET /sdapi/v1/options",
    "lines": 2,
-   "size": "S",
-   "area": "image & video",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -846,11 +566,7 @@
    "merged": "2026-10-21",
    "title": "fix(wan): derive image defaults per invocation",
    "lines": 8,
-   "size": "S",
-   "area": "image & video",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -858,11 +574,7 @@
    "merged": "2026-10-21",
    "title": "fix(worker): select distinct GPUs for multi-GPU allocations",
    "lines": 63,
-   "size": "S",
-   "area": "orchestration",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -870,11 +582,7 @@
    "merged": "2026-10-22",
    "title": "fix(te): invalidate stale prompt embeddings when encoder state changes",
    "lines": 13,
-   "size": "S",
-   "area": "image & video",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -882,11 +590,7 @@
    "merged": "2026-10-22",
    "title": "[Bug] Recover KV event replay across every remaining sequence gap",
    "lines": 166,
-   "size": "M",
-   "area": "gateway & routing",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -894,11 +598,7 @@
    "merged": "2026-10-22",
    "title": "fix(model): decode local file model URIs",
    "lines": 62,
-   "size": "S",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -906,11 +606,7 @@
    "merged": "2026-10-22",
    "title": "fix(llm): normalize tool-only history before counting tokens",
    "lines": 168,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -918,11 +614,7 @@
    "merged": "2026-10-22",
    "title": "fix(llm): preserve tool-call history in null-content templates",
    "lines": 397,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -930,11 +622,7 @@
    "merged": "2026-10-23",
    "title": "fix: advertise Zod tool parameters by their input schema",
    "lines": 356,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 3,
-   "reach": 3
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -942,11 +630,7 @@
    "merged": "2026-10-23",
    "title": "fix: route contextual elicitation through the originating request",
    "lines": 229,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -954,11 +638,7 @@
    "merged": "2026-10-23",
    "title": "Preserve select order for positional column bindings in ST06",
    "lines": 191,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -966,11 +646,7 @@
    "merged": "2026-10-23",
    "title": "Keep following statements executable when CV06 moves a semicolon",
    "lines": 47,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -978,11 +654,7 @@
    "merged": "2026-10-24",
    "title": "fix(llm): forward Llama tools to vLLM, SGLang and MLX chat templates",
    "lines": 129,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -990,11 +662,7 @@
    "merged": "2026-10-24",
    "title": "fix(llm): keep all DeepSeek-V3.1 tool calls completed in one engine text delta",
    "lines": 180,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1002,11 +670,7 @@
    "merged": "2026-10-24",
    "title": "fix(llm): add DeepSeek-V3.2 reasoning tags",
    "lines": 128,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1014,11 +678,7 @@
    "merged": "2026-10-24",
    "title": "fix(mlx): honor stop strings in serial and batched generation",
    "lines": 892,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1026,11 +686,7 @@
    "merged": "2026-10-24",
    "title": "fix(llm): keep completion IDs stable across tool stream chunks",
    "lines": 144,
-   "size": "M",
-   "area": "streaming & requests",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1038,11 +694,7 @@
    "merged": "2026-10-24",
    "title": "fix(image): accept controlnet given as a list",
    "lines": 86,
-   "size": "S",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1050,11 +702,7 @@
    "merged": "2026-10-25",
    "title": "fix(server): reject trailing newlines in label and resource-name validation",
    "lines": 85,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1062,11 +710,7 @@
    "merged": "2026-10-25",
    "title": "fix(server): map concurrent Docker lifecycle conflicts to 404/409",
    "lines": 278,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1074,11 +718,7 @@
    "merged": "2026-10-25",
    "title": "fix(embedding): report each batched caller's token usage",
    "lines": 448,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "modelcontextprotocol/go-sdk",
@@ -1086,11 +726,7 @@
    "merged": "2026-10-26",
    "title": "mcp: wrap ErrConnectionClosed for notifications and interrupted calls",
    "lines": 355,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1098,11 +734,7 @@
    "merged": "2026-10-26",
    "title": "fix(server): validate network policy actions and reject unknown fields",
    "lines": 251,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1110,11 +742,7 @@
    "merged": "2026-10-26",
    "title": "fix(server): keep Docker createdAt stable and record pause/resume transitions",
    "lines": 544,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1122,11 +750,7 @@
    "merged": "2026-10-26",
    "title": "fix(flexible): handle omitted launcher arguments",
    "lines": 77,
-   "size": "S",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1134,11 +758,7 @@
    "merged": "2026-10-26",
    "title": "fix(llm): map native thinking modes in the shared chat renderer",
    "lines": 84,
-   "size": "S",
-   "area": "streaming & requests",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1146,11 +766,7 @@
    "merged": "2026-10-26",
    "title": "fix(llm): render text and image content in MiniCPM-V 2.6 and 4.5 templates",
    "lines": 87,
-   "size": "S",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1158,11 +774,7 @@
    "merged": "2026-10-26",
    "title": "fix(llm): pass request chat template kwargs to the Qwen2-VL processor",
    "lines": 53,
-   "size": "S",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1170,11 +782,7 @@
    "merged": "2026-10-26",
    "title": "fix(llm): normalize GLM-4.1V/4.5V text-only content blocks",
    "lines": 78,
-   "size": "S",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "Ephemeral-AI-Lab/layerfs",
@@ -1182,11 +790,7 @@
    "merged": "2026-10-27",
    "title": "fix(sdk): keep partial suffix lines out of coarse blame",
    "lines": 216,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "Ephemeral-AI-Lab/layerfs",
@@ -1194,11 +798,7 @@
    "merged": "2026-10-27",
    "title": "fix(content): keep text a merge writes off a new file's other links",
    "lines": 303,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "Ephemeral-AI-Lab/layerfs",
@@ -1206,11 +806,7 @@
    "merged": "2026-10-27",
    "title": "fix(storage): store FULL when a delta base alone exceeds the chain budget",
    "lines": 759,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "Ephemeral-AI-Lab/layerfs",
@@ -1218,11 +814,7 @@
    "merged": "2026-10-27",
    "title": "fix(overlay): wake an orphan only when nothing awaits its captured layer",
    "lines": 850,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "hao-ai-lab/FastVideo",
@@ -1230,11 +822,7 @@
    "merged": "2026-10-27",
    "title": "[bugfix] Normalize local and HF-cache model paths before registry lookup",
    "lines": 47,
-   "size": "S",
-   "area": "image & video",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -1242,11 +830,7 @@
    "merged": "2026-10-27",
    "title": "Price partial-time lookbacks when the carry is zero",
    "lines": 256,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -1254,11 +838,7 @@
    "merged": "2026-10-27",
    "title": "Stabilize the Levy Asian engine at low volatility",
    "lines": 255,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1266,11 +846,7 @@
    "merged": "2026-10-27",
    "title": "fix(sdk-go): keep line terminators when joining stdout events",
    "lines": 40,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1278,11 +854,7 @@
    "merged": "2026-10-27",
    "title": "fix(sdk-python): keep code-interpreter output fragments together in Execution.text",
    "lines": 121,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1290,11 +862,7 @@
    "merged": "2026-10-27",
    "title": "fix(sdk-python): round sub-millisecond command timeouts up to 1 ms",
    "lines": 88,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -1302,11 +870,7 @@
    "merged": "2026-10-27",
    "title": "fix(openapi): return a tool error when a response cannot satisfy the output schema",
    "lines": 118,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -1314,11 +878,7 @@
    "merged": "2026-10-27",
    "title": "fix: reject a second HTTP start and allow stopping twice",
    "lines": 110,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -1326,11 +886,7 @@
    "merged": "2026-10-27",
    "title": "fix: keep UserError messages visible when extras do not match the output schema",
    "lines": 76,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -1338,11 +894,7 @@
    "merged": "2026-10-27",
    "title": "fix: advertise object-valued union schemas with a root object type",
    "lines": 372,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1350,11 +902,7 @@
    "merged": "2026-10-27",
    "title": "fix(api): answer 400 for invalid requests on non-LLM endpoints",
    "lines": 765,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 2,
-   "reach": 3
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1362,11 +910,7 @@
    "merged": "2026-10-27",
    "title": "fix(llm): keep every text part and one system message in the InternVL prompt",
    "lines": 168,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1374,11 +918,7 @@
    "merged": "2026-10-28",
    "title": "fix(sdk-go): keep code-interpreter output fragments together in Execution.Text",
    "lines": 219,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1386,11 +926,7 @@
    "merged": "2026-10-28",
    "title": "fix(llm): accept the documented string audio_url in chat messages",
    "lines": 172,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1398,11 +934,7 @@
    "merged": "2026-10-28",
    "title": "fix(api): pass every timestamp_granularities[] value to audio models",
    "lines": 158,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1410,11 +942,7 @@
    "merged": "2026-10-28",
    "title": "fix(transformers): select the dedicated classes for deepseek-vl2 and glm-4v",
    "lines": 103,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1422,11 +950,7 @@
    "merged": "2026-10-28",
    "title": "fix(image): accept a one-element prompt list in SenseNova-U1 image editing",
    "lines": 139,
-   "size": "M",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1434,11 +958,7 @@
    "merged": "2026-10-28",
    "title": "fix(llm): give Baichuan-M2 the Qwen tool parser",
    "lines": 256,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -1446,11 +966,7 @@
    "merged": "2026-10-29",
    "title": "Price Turnbull-Wakeman Asian options when every fixing is known",
    "lines": 102,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -1458,11 +974,7 @@
    "merged": "2026-10-29",
    "title": "Price Pearson spread puts when the conditional strike is not positive",
    "lines": 94,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -1470,11 +982,7 @@
    "merged": "2026-10-29",
    "title": "Preserve expression precedence when ST02 negates a CASE",
    "lines": 32,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "superradcompany/microsandbox",
@@ -1482,11 +990,7 @@
    "merged": "2026-10-29",
    "title": "fix(cli): resolve bare host copy destinations against the current dir",
    "lines": 236,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "superradcompany/microsandbox",
@@ -1494,11 +998,7 @@
    "merged": "2026-10-29",
    "title": "fix(sdk/node): validate kill and connect timeouts before calling native",
    "lines": 117,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -1506,11 +1006,7 @@
    "merged": "2026-10-30",
    "title": "Bound adaptive Gauss-Kronrod recursion and work",
    "lines": 141,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -1518,11 +1014,7 @@
    "merged": "2026-10-30",
    "title": "Include the dividend yield in the replicating variance swap engine",
    "lines": 100,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1530,11 +1022,7 @@
    "merged": "2026-10-30",
    "title": "fix(server): reject duplicate and root Docker mount destinations with 400",
    "lines": 187,
-   "size": "M",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1542,11 +1030,7 @@
    "merged": "2026-10-30",
    "title": "fix(model): validate engine and lightning options before caching",
    "lines": 526,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "vllm-project/vllm",
@@ -1554,11 +1038,7 @@
    "merged": "2026-10-31",
    "title": "[Bugfix][Frontend] Report prompt_tokens_details in batched chat completions",
    "lines": 70,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1566,11 +1046,7 @@
    "merged": "2026-10-31",
    "title": "fix(cli): handle unavailable engines in engine listings",
    "lines": 55,
-   "size": "S",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1578,11 +1054,7 @@
    "merged": "2026-10-31",
    "title": "fix(audio): describe ModelScope-only builtin registrations",
    "lines": 38,
-   "size": "S",
-   "area": "multimodal models",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1590,11 +1062,7 @@
    "merged": "2026-10-31",
    "title": "fix(core): canonicalize virtualenv package override names",
    "lines": 85,
-   "size": "S",
-   "area": "deployment config",
-   "regression": false,
-   "severity": 3,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1602,11 +1070,7 @@
    "merged": "2026-10-31",
    "title": "fix(ocr): validate the engine before caching",
    "lines": 68,
-   "size": "S",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1614,11 +1078,7 @@
    "merged": "2026-10-31",
    "title": "fix(client): use error helpers in remaining request paths",
    "lines": 132,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 2,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1626,11 +1086,7 @@
    "merged": "2026-10-31",
    "title": "fix(embedding): select llama.cpp for matched GGUF specs",
    "lines": 206,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -1638,11 +1094,7 @@
    "merged": "2026-11-01",
    "title": "Exclude bonds to hydrogen from order-specific bond counts",
    "lines": 20,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -1650,11 +1102,7 @@
    "merged": "2026-11-01",
    "title": "Use the heavy atom count in the FMF denominator",
    "lines": 21,
-   "size": "S",
-   "area": "tooling & libraries",
-   "regression": false,
-   "severity": 4,
-   "reach": 1
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1662,11 +1110,7 @@
    "merged": "2026-11-01",
    "title": "fix(llm): match local paths across registered hubs",
    "lines": 239,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1674,11 +1118,7 @@
    "merged": "2026-11-01",
    "title": "fix(model): validate auxiliary GGUF selections before caching",
    "lines": 225,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 2,
-   "reach": 1
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1686,11 +1126,7 @@
    "merged": "2026-11-01",
    "title": "fix(client): normalize trailing slashes in endpoints",
    "lines": 130,
-   "size": "M",
-   "area": "inference engines",
-   "regression": false,
-   "severity": 3,
-   "reach": 2
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -1698,11 +1134,7 @@
    "merged": "2026-11-02",
    "title": "Build the TPSA and RDBE tables during class initialization",
    "lines": 201,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -1710,11 +1142,7 @@
    "merged": "2026-11-02",
    "title": "Count 8- and 9-membered rings in SmallRingDescriptor",
    "lines": 24,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -1722,11 +1150,7 @@
    "merged": "2026-11-02",
    "title": "fix: send default stdio diagnostics to stderr",
    "lines": 195,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -1734,11 +1158,7 @@
    "merged": "2026-11-02",
    "title": "fix: preserve Standard Schema issue path segments",
    "lines": 291,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -1746,11 +1166,7 @@
    "merged": "2026-11-02",
    "title": "fix: load client roots without list-change notifications",
    "lines": 82,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -1758,11 +1174,7 @@
    "merged": "2026-11-02",
    "title": "fix: preserve string resource-template arguments containing commas",
    "lines": 95,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -1770,11 +1182,7 @@
    "merged": "2026-11-02",
    "title": "Prevent LT14 exceptions on newlines inserted by an earlier fix",
    "lines": 35,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "temporalio/sdk-python",
@@ -1782,11 +1190,7 @@
    "merged": "2026-11-02",
    "title": "Preserve an empty TLS table in envconfig dict conversion",
    "lines": 68,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "temporalio/sdk-python",
@@ -1794,11 +1198,7 @@
    "merged": "2026-11-02",
    "title": "Restrict time.clock_gettime and clock_gettime_ns in the workflow sandbox",
    "lines": 41,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -1806,11 +1206,7 @@
    "merged": "2026-11-03",
    "title": "Match the double-bonded phosphorus row in TPSA",
    "lines": 16,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -1818,11 +1214,7 @@
    "merged": "2026-11-03",
    "title": "Measure geometric average-strike Asian times from the valuation date",
    "lines": 262,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -1830,11 +1222,7 @@
    "merged": "2026-11-03",
    "title": "Fix `InverseCumulativePoisson` for large means and probabilities near one",
    "lines": 112,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "neuronsimulator/nrn",
@@ -1842,11 +1230,7 @@
    "merged": "2026-11-03",
    "title": "Use column-major storage for sparse Matrix factorization",
    "lines": 31,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1854,11 +1238,7 @@
    "merged": "2026-11-03",
    "title": "fix(server): reject trailing newlines in gateway, env-name and bucket validation",
    "lines": 87,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "sqlfluff/sqlfluff",
@@ -1866,11 +1246,7 @@
    "merged": "2026-11-03",
    "title": "Preserve identifier meaning when RF06 removes quotes",
    "lines": 26,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "temporalio/sdk-python",
@@ -1878,11 +1254,7 @@
    "merged": "2026-11-03",
    "title": "Reject repeated Worker.run() before bridge validation",
    "lines": 97,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -1890,11 +1262,7 @@
    "merged": "2026-11-03",
    "title": "[Bug] Follow listing pages in multipart upload cleanup",
    "lines": 750,
-   "size": "M",
-   "area": "gateway & routing",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -1902,11 +1270,7 @@
    "merged": "2026-11-03",
    "title": "[Bug] Skip hidden keys while listing files",
    "lines": 470,
-   "size": "M",
-   "area": "gateway & routing",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "neuronsimulator/nrn",
@@ -1914,11 +1278,7 @@
    "merged": "2026-11-04",
    "title": "Fix the precedence in ranged Vector.mean",
    "lines": 4,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1926,11 +1286,7 @@
    "merged": "2026-11-04",
    "title": "fix(llm): reject registrations with colliding cache paths",
    "lines": 536,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1938,11 +1294,7 @@
    "merged": "2026-11-04",
    "title": "fix(client): accept image URLs in image_edit",
    "lines": 448,
-   "size": "M",
-   "area": "multimodal models",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1950,11 +1302,7 @@
    "merged": "2026-11-04",
    "title": "fix(client): avoid blocking the event loop when constructing AsyncClient",
    "lines": 595,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -1962,11 +1310,7 @@
    "merged": "2026-11-05",
    "title": "fix(execd): reject directory downloads and explain invalid Range errors",
    "lines": 283,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1974,11 +1318,7 @@
    "merged": "2026-11-05",
    "title": "fix(llm): validate recorded custom LLM cache sources",
    "lines": 1354,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -1986,11 +1326,7 @@
    "merged": "2026-11-05",
    "title": "fix(llm): align the DeepSeek-V3.2 tool prompt with its parser",
    "lines": 665,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -1998,11 +1334,7 @@
    "merged": "2026-11-06",
    "title": "Write PDB element symbols in columns 77-78",
    "lines": 53,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2010,11 +1342,7 @@
    "merged": "2026-11-06",
    "title": "Match the element in common isotope lookups",
    "lines": 31,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2022,11 +1350,7 @@
    "merged": "2026-11-06",
    "title": "Skip unknown double-bond parity when reading InChI",
    "lines": 36,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -2034,11 +1358,7 @@
    "merged": "2026-11-06",
    "title": "Reflect negative integer orders in modified Bessel I",
    "lines": 37,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -2046,11 +1366,7 @@
    "merged": "2026-11-06",
    "title": "fix(execd): report Linux file birth time as created_at",
    "lines": 121,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -2058,11 +1374,7 @@
    "merged": "2026-11-06",
    "title": "fix(execd): emit Jupyter completion after successful execution finishes",
    "lines": 482,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -2070,11 +1382,7 @@
    "merged": "2026-11-06",
    "title": "[Bug] Honor Redis deadlines for admission and routing reads",
    "lines": 491,
-   "size": "M",
-   "area": "gateway & routing",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -2082,11 +1390,7 @@
    "merged": "2026-11-08",
    "title": "fix(server): reject unknown fields in closed request objects",
    "lines": 332,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -2094,11 +1398,7 @@
    "merged": "2026-11-10",
    "title": "Skip elements outside the MMElementRule table",
    "lines": 31,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2106,11 +1406,7 @@
    "merged": "2026-11-10",
    "title": "Include bromine in RDBE calculations",
    "lines": 29,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -2118,11 +1414,7 @@
    "merged": "2026-11-10",
    "title": "Preserve Newton and Halley estimates for `NewtonSafe` fallback",
    "lines": 88,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -2130,11 +1422,7 @@
    "merged": "2026-11-10",
    "title": "Keep missing Greeks unavailable in `ForwardPerformanceVanillaEngine`",
    "lines": 105,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -2142,11 +1430,7 @@
    "merged": "2026-11-11",
    "title": "Preserve implicit hydrogens in polarizability calculations",
    "lines": 460,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "LMCache/LMCache",
@@ -2154,11 +1438,7 @@
    "merged": "2026-11-12",
    "title": "[Bugfix][MP] List declared shared pools in /instances/usage while they are empty",
    "lines": 71,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2166,11 +1446,7 @@
    "merged": "2026-11-12",
    "title": "Read MOL2 amide bonds without aromatic flags",
    "lines": 126,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -2178,11 +1454,7 @@
    "merged": "2026-11-12",
    "title": "Fix the gamma and chi-square CDFs for large parameters",
    "lines": 102,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2190,11 +1462,7 @@
    "merged": "2026-11-12",
    "title": "fix(core): avoid restarting an in-flight crash recovery",
    "lines": 134,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2202,11 +1470,7 @@
    "merged": "2026-11-12",
    "title": "fix(realtime): settle forwarding tasks before backend teardown",
    "lines": 64,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2214,11 +1478,7 @@
    "merged": "2026-11-12",
    "title": "fix(realtime): accept media frames at the configured size limit",
    "lines": 26,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2226,11 +1486,7 @@
    "merged": "2026-11-12",
    "title": "fix(reload): preserve vLLM validation errors across actor calls",
    "lines": 69,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2238,11 +1494,7 @@
    "merged": "2026-11-12",
    "title": "fix(api): avoid aborting requests after rejected stream setup",
    "lines": 95,
-   "size": "S",
-   "area": "streaming & requests",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2250,11 +1502,7 @@
    "merged": "2026-11-12",
    "title": "fix(core): keep keyed chat and abort calls on the serving path",
    "lines": 118,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -2262,11 +1510,7 @@
    "merged": "2026-11-13",
    "title": "Fix theta of the cliquet and performance engines on non-flat curves",
    "lines": 125,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -2274,11 +1518,7 @@
    "merged": "2026-11-14",
    "title": "Preserve SD property values containing angle brackets",
    "lines": 50,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2286,11 +1526,7 @@
    "merged": "2026-11-14",
    "title": "Keep Gaussian input writer outputs independent",
    "lines": 31,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2298,11 +1534,7 @@
    "merged": "2026-11-14",
    "title": "Honor the configured maximum in RDBERule",
    "lines": 35,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2310,11 +1542,7 @@
    "merged": "2026-11-14",
    "title": "Preserve atom mapping indices in CML round trips",
    "lines": 81,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2322,11 +1550,7 @@
    "merged": "2026-11-14",
    "title": "Ignore disabled elements when choosing the formula generator",
    "lines": 78,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2334,11 +1558,7 @@
    "merged": "2026-11-14",
    "title": "Return the configured tolerance in IsotopePatternRule",
    "lines": 39,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2346,11 +1566,7 @@
    "merged": "2026-11-14",
    "title": "fix(core): reuse request IDs after completed tasks",
    "lines": 265,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2358,11 +1574,7 @@
    "merged": "2026-11-14",
    "title": "fix(reload): wait for dependent replica retirement before advancing rollout",
    "lines": 760,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2370,11 +1582,7 @@
    "merged": "2026-11-14",
    "title": "fix(audio): answer 400 for invalid Qwen3 vLLM audio requests",
    "lines": 225,
-   "size": "M",
-   "area": "multimodal models",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2382,11 +1590,7 @@
    "merged": "2026-11-14",
    "title": "fix(api): clean up Responses model stream iterators",
    "lines": 867,
-   "size": "M",
-   "area": "streaming & requests",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2394,11 +1598,7 @@
    "merged": "2026-11-14",
    "title": "fix(xavier): prune stale bindings before enforcing the key cap",
    "lines": 71,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2406,11 +1606,7 @@
    "merged": "2026-11-15",
    "title": "Accept V2000 Sgroup data lines longer than 80 columns",
    "lines": 36,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2418,11 +1614,7 @@
    "merged": "2026-11-15",
    "title": "Skip blank lines at XYZ frame boundaries",
    "lines": 77,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2430,11 +1622,7 @@
    "merged": "2026-11-15",
    "title": "Add lone pairs to the clone in PiElectronegativityDescriptor",
    "lines": 33,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2442,11 +1630,7 @@
    "merged": "2026-11-15",
    "title": "Reject proton removal beyond the available hydrogen count",
    "lines": 13,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -2454,11 +1638,7 @@
    "merged": "2026-11-15",
    "title": "fix(execd): verify file identity before using birth time",
    "lines": 52,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2466,11 +1646,7 @@
    "merged": "2026-11-15",
    "title": "fix(core): retain failed initial launches for admitted cleanup",
    "lines": 1094,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2478,11 +1654,7 @@
    "merged": "2026-11-15",
    "title": "fix(api): describe the selected replica before inference",
    "lines": 176,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2490,11 +1662,7 @@
    "merged": "2026-11-15",
    "title": "fix(api): classify request ID admission conflicts",
    "lines": 330,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -2502,11 +1670,7 @@
    "merged": "2026-11-16",
    "title": "Parse named InChI flags before timeout options",
    "lines": 57,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -2514,11 +1678,7 @@
    "merged": "2026-11-16",
    "title": "Handle missing roots in holder-extensible calls",
    "lines": 160,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2526,11 +1686,7 @@
    "merged": "2026-11-16",
    "title": "fix(auth): reject PKCE verifiers without an authorization challenge",
    "lines": 58,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2538,11 +1694,7 @@
    "merged": "2026-11-16",
    "title": "fix(auth): bind authorization codes to their redirect URI",
    "lines": 107,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2550,11 +1702,7 @@
    "merged": "2026-11-16",
    "title": "fix(auth): honor access token TTL fallback",
    "lines": 182,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2562,11 +1710,7 @@
    "merged": "2026-11-16",
    "title": "fix(auth): normalize GitHub granted scopes before token issuance",
    "lines": 241,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2574,11 +1718,7 @@
    "merged": "2026-11-16",
    "title": "fix(xavier): preserve SGLang shared-prefix batches",
    "lines": 513,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2586,11 +1726,7 @@
    "merged": "2026-11-16",
    "title": "fix(api): return 400 for unsupported cache_salt requests",
    "lines": 283,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2598,11 +1734,7 @@
    "merged": "2026-11-16",
    "title": "fix(api): return 400 for P/D request validation errors",
    "lines": 282,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "cdk/cdk",
@@ -2610,11 +1742,7 @@
    "merged": "2026-11-17",
    "title": "Handle zero symmetry probabilities in WHIM descriptors",
    "lines": 77,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -2622,11 +1750,7 @@
    "merged": "2026-11-17",
    "title": "Initialize and reset integrator diagnostic state",
    "lines": 165,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "opensandbox-group/OpenSandbox",
@@ -2634,11 +1758,7 @@
    "merged": "2026-11-17",
    "title": "fix(execd): validate rename paths before processing the batch",
    "lines": 300,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vllm-project/aibrix",
@@ -2646,11 +1766,7 @@
    "merged": "2026-11-17",
    "title": "[CI] Wait for prefill token release in TRT async failure tests",
    "lines": 6,
-   "size": "S",
-   "area": "gateway & routing",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "lballabio/QuantLib",
@@ -2658,11 +1774,7 @@
    "merged": "2026-11-18",
    "title": "Fix `StudentDistribution` overflow at large degrees of freedom",
    "lines": 53,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2670,11 +1782,7 @@
    "merged": "2026-11-18",
    "title": "fix: keep completed tool signals active when sessions close",
    "lines": 151,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2682,11 +1790,7 @@
    "merged": "2026-11-18",
    "title": "fix: preserve Zod 4 intersections in advertised tool inputs",
    "lines": 362,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2694,11 +1798,7 @@
    "merged": "2026-11-18",
    "title": "fix(auth): serve the configured OAuth callback path",
    "lines": 80,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2706,11 +1806,7 @@
    "merged": "2026-11-18",
    "title": "fix(auth): redirect upstream authorization errors to the client",
    "lines": 167,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2718,11 +1814,7 @@
    "merged": "2026-11-18",
    "title": "fix(auth): let Node exit after an OAuth server stops",
    "lines": 73,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2730,11 +1822,7 @@
    "merged": "2026-11-18",
    "title": "fix(edge): unblock SSE cancellation and session teardown",
    "lines": 328,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2742,11 +1830,7 @@
    "merged": "2026-11-18",
    "title": "fix(auth): match the Bearer scheme case-insensitively",
    "lines": 55,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2754,11 +1838,7 @@
    "merged": "2026-11-18",
    "title": "fix(auth): preserve non-2xx form-encoded upstream OAuth errors",
    "lines": 190,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2766,11 +1846,7 @@
    "merged": "2026-11-18",
    "title": "fix(cli): validate servers with FastMCP installed only in the target project",
    "lines": 54,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2778,11 +1854,7 @@
    "merged": "2026-11-18",
    "title": "fix: stop progress and streamed content after a tool call settles",
    "lines": 56,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2790,11 +1862,7 @@
    "merged": "2026-11-18",
    "title": "fix: fall back for stream keepalive intervals below 1 ms",
    "lines": 10,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2802,11 +1870,7 @@
    "merged": "2026-11-18",
    "title": "fix: omit tools with incompatible schema root types from tools/list",
    "lines": 170,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -2814,11 +1878,7 @@
    "merged": "2026-11-18",
    "title": "fix(auth): reject redirect URIs with fragments",
    "lines": 103,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vllm-project/semantic-router",
@@ -2826,11 +1886,7 @@
    "merged": "2026-11-18",
    "title": "[Bug] Accept SGLang metadata in buffered Chat responses",
    "lines": 79,
-   "size": "S",
-   "area": "gateway & routing",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2838,11 +1894,7 @@
    "merged": "2026-11-18",
    "title": "fix(core): normalize options before sharded model dispatch",
    "lines": 134,
-   "size": "M",
-   "area": "orchestration",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2850,11 +1902,7 @@
    "merged": "2026-11-18",
    "title": "fix(transformers): serve batch-only text models with one slot",
    "lines": 122,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "gazebosim/gz-sim",
@@ -2862,11 +1910,7 @@
    "merged": "2026-11-19",
    "title": "Thruster: read the integral and derivative gains",
    "lines": 149,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "gazebosim/gz-sim",
@@ -2874,11 +1918,7 @@
    "merged": "2026-11-19",
    "title": "BuoyancyEngine: initialize bladder volume and set point together",
    "lines": 181,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2886,11 +1926,7 @@
    "merged": "2026-11-19",
    "title": "fix(api): bound the wait for chat reservation release after failure",
    "lines": 75,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2898,11 +1934,7 @@
    "merged": "2026-11-19",
    "title": "fix(core): allow Supervisor control pause with Router node watches open",
    "lines": 130,
-   "size": "M",
-   "area": "orchestration",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2910,11 +1942,7 @@
    "merged": "2026-11-19",
    "title": "fix(api): validate benchmarks against the loaded context limit",
    "lines": 91,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2922,11 +1950,7 @@
    "merged": "2026-11-19",
    "title": "fix(core): validate Token Router backend limits against loaded context",
    "lines": 99,
-   "size": "S",
-   "area": "streaming & requests",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2934,11 +1958,7 @@
    "merged": "2026-11-20",
    "title": "Preserve SD property values around numbered data fields",
    "lines": 146,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "gazebosim/gz-sim",
@@ -2946,11 +1966,7 @@
    "merged": "2026-11-20",
    "title": "LookupWheelSlip: use the image width as the row stride",
    "lines": 152,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2958,11 +1974,7 @@
    "merged": "2026-11-20",
    "title": "fix(api): avoid routing turns for audio capability queries",
    "lines": 730,
-   "size": "M",
-   "area": "multimodal models",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2970,11 +1982,7 @@
    "merged": "2026-11-20",
    "title": "fix(api): honor the Token Router flag for Messages and Responses",
    "lines": 146,
-   "size": "M",
-   "area": "streaming & requests",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -2982,11 +1990,7 @@
    "merged": "2026-11-20",
    "title": "fix(api): return 400 for unreadable cache session bodies",
    "lines": 50,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -2994,11 +1998,7 @@
    "merged": "2026-11-23",
    "title": "Count the start atom in LargestPiSystemDescriptor",
    "lines": 44,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "cdk/cdk",
@@ -3006,11 +2006,7 @@
    "merged": "2026-11-23",
    "title": "Fix MMFF94 bond classes for aryl-carbonyl and aryl-vinyl bonds",
    "lines": 55,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "gazebosim/gz-sim",
@@ -3018,11 +2014,7 @@
    "merged": "2026-11-23",
    "title": "AdvancedLiftDrag: preserve aerodynamic force at zero angle of attack",
    "lines": 187,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3030,11 +2022,7 @@
    "merged": "2026-11-23",
    "title": "fix(api): accept realtime output messages at the configured size limit",
    "lines": 63,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "fonttools/fonttools",
@@ -3042,11 +2030,7 @@
    "merged": "2026-11-25",
    "title": "[TupleVariation] Reject explicit point counts above 32767",
    "lines": 38,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "fonttools/fonttools",
@@ -3054,11 +2038,7 @@
    "merged": "2026-11-25",
    "title": "[ttLib] Forward recalculation options when opening collections",
    "lines": 44,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "gazebosim/gz-sim",
@@ -3066,11 +2046,7 @@
    "merged": "2026-11-25",
    "title": "ForceTorque: shift the wrench to the sensor origin before rotating it",
    "lines": 103,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "gazebosim/gz-sim",
@@ -3078,11 +2054,7 @@
    "merged": "2026-11-25",
    "title": "TrajectoryFollower: rotate the commanded wrench with the link orientation",
    "lines": 159,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "gazebosim/gz-sim",
@@ -3090,11 +2062,7 @@
    "merged": "2026-11-25",
    "title": "JointController: update the shared PID once per step",
    "lines": 129,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "fonttools/fonttools",
@@ -3102,11 +2070,7 @@
    "merged": "2026-11-26",
    "title": "[instancer] Preserve the caller's axis limits in static instancing",
    "lines": 19,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "fonttools/fonttools",
@@ -3114,11 +2078,7 @@
    "merged": "2026-11-26",
    "title": "[recordingPen] Interpolate contours without on-curve points",
    "lines": 58,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "fonttools/fonttools",
@@ -3126,11 +2086,7 @@
    "merged": "2026-11-27",
    "title": "[svgLib.path] Preserve the endpoint when converting arcs to cubics",
    "lines": 40,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "fonttools/fonttools",
@@ -3138,11 +2094,7 @@
    "merged": "2026-11-27",
    "title": "[feaLib] Set OS/2 family class, subscript, superscript and strikeout fields",
    "lines": 90,
-   "size": "S",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3150,11 +2102,7 @@
    "merged": "2026-11-27",
    "title": "fix(llm): preserve RoPE fields in vLLM scaling overrides",
    "lines": 541,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3162,11 +2110,7 @@
    "merged": "2026-11-27",
    "title": "fix(api): apply declared reasoning effort to Responses",
    "lines": 254,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3174,11 +2118,7 @@
    "merged": "2026-11-29",
    "title": "fix(watermark): honor auto mask for generated images",
    "lines": 24,
-   "size": "S",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3186,11 +2126,7 @@
    "merged": "2026-11-29",
    "title": "fix(chat): run uploaded scripts off the event loop",
    "lines": 45,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3198,11 +2134,7 @@
    "merged": "2026-11-29",
    "title": "fix(offload): release pinned cpu weights on model unload",
    "lines": 30,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3210,11 +2142,7 @@
    "merged": "2026-11-29",
    "title": "fix(video): remove rejected containers from lossless codec presets",
    "lines": 47,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3222,11 +2150,7 @@
    "merged": "2026-11-29",
    "title": "fix(video): return HTTP 400 for invalid LTX-2.5 requests",
    "lines": 639,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3234,11 +2158,7 @@
    "merged": "2026-11-30",
    "title": "fix(api): use the selected replica's tool capability for chat completions",
    "lines": 675,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3246,11 +2166,7 @@
    "merged": "2026-11-30",
    "title": "fix(rerank): return 400 for invalid Nemotron documents and queries",
    "lines": 284,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3258,11 +2174,7 @@
    "merged": "2026-12-01",
    "title": "fix(chat): preserve generation metadata when saving result images",
    "lines": 51,
-   "size": "S",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3270,11 +2182,7 @@
    "merged": "2026-12-01",
    "title": "fix(chat): accept width and height in video context",
    "lines": 41,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3282,11 +2190,7 @@
    "merged": "2026-12-01",
    "title": "fix(chat): redact server file paths before persisting messages",
    "lines": 62,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3294,11 +2198,7 @@
    "merged": "2026-12-01",
    "title": "fix(api): reject oversized OpenTelemetry settings integers",
    "lines": 481,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3306,11 +2206,7 @@
    "merged": "2026-12-01",
    "title": "fix(image): return 400 for invalid modular image size and count",
    "lines": 88,
-   "size": "S",
-   "area": "multimodal models",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3318,11 +2214,7 @@
    "merged": "2026-12-01",
    "title": "fix(api): reject invalid catalog selectors with HTTP 400",
    "lines": 93,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "punkpeye/fastmcp",
@@ -3330,11 +2222,7 @@
    "merged": "2026-12-02",
    "title": "fix(auth): forward client S256 PKCE upstream",
    "lines": 393,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3342,11 +2230,7 @@
    "merged": "2026-12-02",
    "title": "fix(exr): preserve chromaticities in saved images",
    "lines": 65,
-   "size": "S",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3354,11 +2238,7 @@
    "merged": "2026-12-02",
    "title": "fix(api): report failed video encodes",
    "lines": 122,
-   "size": "M",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3366,11 +2246,7 @@
    "merged": "2026-12-02",
    "title": "fix(image): validate LightOnOCR-3 prompt types",
    "lines": 75,
-   "size": "S",
-   "area": "multimodal models",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3378,11 +2254,7 @@
    "merged": "2026-12-02",
    "title": "fix(api): return 409 when cancelling a settled launch",
    "lines": 157,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3390,11 +2262,7 @@
    "merged": "2026-12-02",
    "title": "fix(api): reject oversized system settings integers",
    "lines": 554,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3402,11 +2270,7 @@
    "merged": "2026-12-03",
    "title": "fix(video): correct colour shifts in vp8 and three avi presets",
    "lines": 48,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3414,11 +2278,7 @@
    "merged": "2026-12-03",
    "title": "fix(chat): return recent messages when opening or restoring a session",
    "lines": 35,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3426,11 +2286,7 @@
    "merged": "2026-12-03",
    "title": "fix(chat): preserve concurrent session draft edits",
    "lines": 151,
-   "size": "M",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3438,11 +2294,7 @@
    "merged": "2026-12-03",
    "title": "fix(api): return 500 when the selected model fails to load",
    "lines": 41,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3450,11 +2302,7 @@
    "merged": "2026-12-03",
    "title": "fix(chat): honor the current image format when saving results",
    "lines": 28,
-   "size": "S",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3462,11 +2310,7 @@
    "merged": "2026-12-03",
    "title": "fix(api): save literal asterisks in OTLP API keys",
    "lines": 212,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3474,11 +2318,7 @@
    "merged": "2026-12-03",
    "title": "fix(api): cap OpenTelemetry settings at JavaScript's safe integer limit",
    "lines": 714,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3486,11 +2326,7 @@
    "merged": "2026-12-03",
    "title": "fix(api): return 400 for invalid flexible inference bodies",
    "lines": 80,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3498,11 +2334,7 @@
    "merged": "2026-12-03",
    "title": "fix(audio): return client errors for invalid speech forms",
    "lines": 116,
-   "size": "M",
-   "area": "multimodal models",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3510,11 +2342,7 @@
    "merged": "2026-12-04",
    "title": "fix(video): preserve stream display rotation in converted previews",
    "lines": 39,
-   "size": "S",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3522,11 +2350,7 @@
    "merged": "2026-12-04",
    "title": "fix(chat): show the newest operation when history timestamps tie",
    "lines": 12,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3534,11 +2358,7 @@
    "merged": "2026-12-04",
    "title": "fix(story): ignore the final newline in frame prompts",
    "lines": 53,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3546,11 +2366,7 @@
    "merged": "2026-12-04",
    "title": "fix(chat): accept advertised detailer model lists",
    "lines": 14,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3558,11 +2374,7 @@
    "merged": "2026-12-04",
    "title": "fix(3d): cap pandas in the Hunyuan3D virtual environment",
    "lines": 3,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3570,11 +2382,7 @@
    "merged": "2026-12-04",
    "title": "fix(assistant): allow switching reused models after the dedicated model stops",
    "lines": 53,
-   "size": "S",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3582,11 +2390,7 @@
    "merged": "2026-12-04",
    "title": "fix(3d): finalize mesh progress after failure or abort",
    "lines": 215,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3594,11 +2398,7 @@
    "merged": "2026-12-05",
    "title": "fix(chat): read the negative prompt for bare negative",
    "lines": 13,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3606,11 +2406,7 @@
    "merged": "2026-12-05",
    "title": "fix(chat): stop scripts at session transitions",
    "lines": 22,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3618,11 +2414,7 @@
    "merged": "2026-12-05",
    "title": "fix(watermark): return a client error for unreadable video input",
    "lines": 84,
-   "size": "S",
-   "area": "image & video",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3630,11 +2422,7 @@
    "merged": "2026-12-05",
    "title": "fix(chat): stop scripts at bare Control settings imports",
    "lines": 26,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3642,11 +2430,7 @@
    "merged": "2026-12-05",
    "title": "fix(deploy): skip service restart for a configured, disabled assistant",
    "lines": 127,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3654,11 +2438,7 @@
    "merged": "2026-12-05",
    "title": "fix(decision): validate launch options before caching",
    "lines": 114,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 2,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3666,11 +2446,7 @@
    "merged": "2026-12-05",
    "title": "fix(assistant): report stopped dedicated models as unavailable",
    "lines": 340,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3678,11 +2454,7 @@
    "merged": "2026-12-06",
    "title": "fix(decision): match cache engines to registered versions",
    "lines": 302,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vllm-project/semantic-router",
@@ -3690,11 +2462,7 @@
    "merged": "2026-12-07",
    "title": "[Bug] Restore idle spend budget expiry after overlapping holds settle",
    "lines": 114,
-   "size": "M",
-   "area": "gateway & routing",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3702,11 +2470,7 @@
    "merged": "2026-12-07",
    "title": "fix(decision): restore custom model cache versions after restart",
    "lines": 145,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3714,11 +2478,7 @@
    "merged": "2026-12-07",
    "title": "fix(core): refuse ambiguous version-only cache deletion",
    "lines": 3703,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3726,11 +2486,7 @@
    "merged": "2026-12-07",
    "title": "fix(decision): launch the registered source for a model version",
    "lines": 488,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "fonttools/fonttools",
@@ -3738,11 +2494,7 @@
    "merged": "2026-12-08",
    "title": "[cffLib] Keep the final CFF2 subroutine token when removing hints",
    "lines": 111,
-   "size": "M",
-   "area": "tooling & libraries",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3750,11 +2502,7 @@
    "merged": "2026-12-08",
    "title": "fix(api): omit scheduler entries without constructors",
    "lines": 32,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3762,11 +2510,7 @@
    "merged": "2026-12-08",
    "title": "fix(postprocess): assemble DCC output at the upscaled size",
    "lines": 80,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vllm-project/semantic-router",
@@ -3774,11 +2518,7 @@
    "merged": "2026-12-08",
    "title": "[Bug] Preserve finish reasons for buffered Chat alternatives",
    "lines": 183,
-   "size": "M",
-   "area": "gateway & routing",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vllm-project/semantic-router",
@@ -3786,11 +2526,7 @@
    "merged": "2026-12-08",
    "title": "[Bug] Honor max_retries for remote embedding deployments",
    "lines": 167,
-   "size": "M",
-   "area": "gateway & routing",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3798,11 +2534,7 @@
    "merged": "2026-12-08",
    "title": "fix(audio): restore English-only Whisper transcription",
    "lines": 119,
-   "size": "M",
-   "area": "multimodal models",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "xorbitsai/inference",
@@ -3810,11 +2542,7 @@
    "merged": "2026-12-08",
    "title": "fix(llm): list text-only GGUF caches after restart",
    "lines": 201,
-   "size": "M",
-   "area": "inference engines",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3822,11 +2550,7 @@
    "merged": "2026-12-09",
    "title": "fix(chat): preserve concurrent edits during snapshot operations",
    "lines": 185,
-   "size": "M",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3834,11 +2558,7 @@
    "merged": "2026-12-09",
    "title": "fix(prompt): preserve separators around escaped brackets in native prompts",
    "lines": 204,
-   "size": "M",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3846,11 +2566,7 @@
    "merged": "2026-12-09",
    "title": "fix(api): read raw PUT upload bodies on the request loop",
    "lines": 69,
-   "size": "S",
-   "area": "image & video",
-   "severity": 3,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vladmandic/sdnext",
@@ -3858,11 +2574,7 @@
    "merged": "2026-12-09",
    "title": "fix(styles): honor false in style extras",
    "lines": 91,
-   "size": "S",
-   "area": "image & video",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "S"
   },
   {
    "repo": "vllm-project/semantic-router",
@@ -3870,11 +2582,31 @@
    "merged": "2026-12-09",
    "title": "[Bug] Respect each remote embedding deployment's request policy",
    "lines": 144,
-   "size": "M",
-   "area": "gateway & routing",
-   "severity": 4,
-   "reach": 2,
-   "regression": false
+   "size": "M"
   }
- ]
+ ],
+ "stars": {
+  "Ephemeral-AI-Lab/layerfs": 2976,
+  "LMCache/LMCache": 12606,
+  "cdk/cdk": 614,
+  "fonttools/fonttools": 5357,
+  "gazebosim/gz-sim": 1611,
+  "gpustack/gpustack": 6206,
+  "hao-ai-lab/FastVideo": 4883,
+  "lballabio/QuantLib": 7867,
+  "modelcontextprotocol/go-sdk": 5458,
+  "morluto/rea": 494518,
+  "neuronsimulator/nrn": 571,
+  "opensandbox-group/OpenSandbox": 18287,
+  "punkpeye/fastmcp": 3292,
+  "sqlfluff/sqlfluff": 10051,
+  "superradcompany/microsandbox": 9388,
+  "temporalio/sdk-python": 1267,
+  "vladmandic/sdnext": 7396,
+  "vllm-project/aibrix": 5239,
+  "vllm-project/guidellm": 1840,
+  "vllm-project/semantic-router": 6675,
+  "vllm-project/vllm": 98559,
+  "xorbitsai/inference": 9713
+ }
 }
