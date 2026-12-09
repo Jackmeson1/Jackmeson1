@@ -16,7 +16,7 @@ import urllib.request
 from pathlib import Path
 
 AUTHOR = "Jackmeson1"
-QUERY = f"author:{AUTHOR} is:pr is:merged -user:{AUTHOR} -repo:The-Last-Math-Competition/The-Last-Math-Competition"
+QUERY = f"author:{AUTHOR} is:pr is:merged -user:{AUTHOR} -repo:The-Last-Math-Competition/The-Last-Math-Competition -repo:RSI-Labs/The-Last-Math-Competition"
 MEDIUM_LINES = 100  # "M" = 100+ changed lines (additions + deletions), "S" = fewer
 LEDGER = Path(__file__).with_name("ledger.json")
 
