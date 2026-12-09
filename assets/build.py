@@ -1,7 +1,6 @@
 """Builds the profile SVGs (light and dark) and README.md from assets/ledger.json: python assets/build.py
 
-The ledger is refreshed by assets/update.py (daily in GitHub Actions). Edit an entry's "area" or "regression" in
-ledger.json by hand to reclassify it; update.py never overwrites existing entries.
+The ledger is refreshed by assets/update.py (daily in GitHub Actions): merged PRs and each project's star count.
 
 The SVGs animate with CSS only (no script), and their resting state is the final frame, so static renderers and
 prefers-reduced-motion both show the finished picture.
@@ -14,7 +13,9 @@ from pathlib import Path
 from urllib.parse import quote_plus
 
 HERE = Path(__file__).parent
-PRS = json.loads((HERE / "ledger.json").read_text(encoding="utf-8"))["prs"]  # merged PRs in other people's repositories
+DATA = json.loads((HERE / "ledger.json").read_text(encoding="utf-8"))
+PRS = DATA["prs"]  # merged PRs in other people's repositories
+STARS = DATA.get("stars", {})  # GitHub stars per project, refreshed by update.py
 NAMES = {  # display names; any other repository shows as its name
     "vllm-project/aibrix": "AIBrix", "xorbitsai/inference": "Xinference", "gpustack/gpustack": "GPUStack",
     "vllm-project/semantic-router": "Semantic Router", "vllm-project/guidellm": "guidellm",
@@ -216,9 +217,10 @@ def workflow(p):
 """
 
 
-# The card shows impact-score bands, and block colour shows the size of the change (user, 2026-11-02: the old four areas read as
-# infrastructure only, and a score reads better than named categories). ledger.json holds severity and reach per PR, by hand.
-BANDS = (("9-12", "High", 9), ("5-8", "Medium", 5), ("2-4", "Low", 0))  # (scores, name, minimum score)
+# The card shows merged PRs by project, and block colour shows the size of the change (user, 2026-12-09: the self-scored
+# impact bands carried almost no information; new PRs could not reach "high" and the other two bands followed title
+# wording). Rows: the projects with the most merges, then the rest; the star is the project's GitHub star count.
+TOP = 6
 SIZES = (("l", 200, "200+ lines"), ("m", 50, "50-199"), ("s", 0, "under 50"))  # (class, minimum changed lines, legend)
 
 
@@ -226,44 +228,47 @@ def size_class(lines):
     return next(c for c, least, _ in SIZES if lines >= least)
 
 
-def score(p):
-    """IMPACT.md: severity x reach, +2 for a release regression, capped at the top of the scale."""
-    return min(12, p["severity"] * p["reach"] + (2 if p.get("regression") else 0))
+def stars(n):
+    return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
 
 def _ledger():
-    """Merged upstream PRs by impact band, each row's blocks ordered from the largest size band down."""
+    """(label, star note, blocks) per row: the TOP projects by merges, then one row for the rest."""
     order = {c: i for i, (c, _, _) in enumerate(SIZES)}
-    rows = {f"{scores}  {name}": [] for scores, name, _ in BANDS}
+    by_repo = {}
     for p in PRS:
-        scores, name, _ = next(b for b in BANDS if score(p) >= b[2])
-        rows[f"{scores}  {name}"].append(size_class(p["lines"]))
-    return [(name, sorted(blocks, key=order.get)) for name, blocks in rows.items()]
+        by_repo.setdefault(p["repo"], []).append(size_class(p["lines"]))
+    ranked = sorted(by_repo, key=lambda r: (-len(by_repo[r]), -STARS.get(r, 0), r))
+    rows = [(name(r), f"\u2605 {stars(STARS[r])}" if r in STARS else "", by_repo[r]) for r in ranked[:TOP]]
+    rest = ranked[TOP:]
+    if rest:
+        rows.append((f"+{len(rest)} projects", "", [b for r in rest for b in by_repo[r]]))
+    return [(label, note, sorted(blocks, key=order.get)) for label, note, blocks in rows]
 
 
 LEDGER = _ledger()
 
 
 def ledger(p):
-    """Every merged upstream PR as a block: rows by impact score, colour by changed lines."""
-    total = sum(len(b) for _, b in LEDGER)
-    sizes = "; ".join(f"{sum(b.count(c) for _, b in LEDGER)} {legend}" for c, _, legend in SIZES)
-    x_lab, x_bar, bh = 44, 236, 18
-    unit = min(34, (790 - x_bar) // max(len(b) for _, b in LEDGER))  # long rows shrink their blocks to fit
-    bw = unit - 5 if unit > 12 else unit - 3
-    y0, step = 112, 40
-    rows, k = [], 0
-    for i, (group, blocks) in enumerate(LEDGER):
+    """Merged upstream PRs per project: one bar per row, its segments coloured by changed lines."""
+    total = sum(len(b) for _, _, b in LEDGER)
+    sizes = "; ".join(f"{sum(b.count(c) for _, _, b in LEDGER)} {legend}" for c, _, legend in SIZES)
+    x_lab, x_bar, bh = 44, 250, 18
+    unit = (790 - x_bar) / max(len(b) for _, _, b in LEDGER)
+    y0, step = 112, 34
+    rows = []
+    for i, (label, note, blocks) in enumerate(LEDGER):
         y = y0 + i * step
-        cells = []
-        for j, b in enumerate(blocks):
-            x = x_bar + j * unit
-            cells.append(f'<rect x="{x}" y="{y - bh + 4}" width="{bw}" height="{bh}" rx="3" '
-                         f'class="blk {b} pop" style="animation-delay:{0.3 + k * 0.025:.2f}s"/>')
-            k += 1
-        end = x_bar + len(blocks) * unit
-        rows.append(f'<text x="{x_lab}" y="{y}" class="area">{escape(group)}</text>{"".join(cells)}'
-                    f'<text x="{end + 6}" y="{y}" class="cnt">{len(blocks)}</text>')
+        x, segs = float(x_bar), []
+        for c, _, _ in SIZES:
+            n = blocks.count(c)
+            if n:
+                segs.append(f'<rect x="{x:.1f}" y="{y - bh + 4}" width="{max(n * unit - 2, 1.5):.1f}" height="{bh}" rx="3" '
+                            f'class="blk {c} grow" style="animation-delay:{0.3 + i * 0.12:.2f}s"/>')
+                x += n * unit
+        star = f'<text x="{x_bar - 14}" y="{y}" class="note" text-anchor="end">{escape(note)}</text>' if note else ""
+        rows.append(f'<text x="{x_lab}" y="{y}" class="area">{escape(label)}</text>{star}{"".join(segs)}'
+                    f'<text x="{x + 6:.1f}" y="{y}" class="cnt">{len(blocks)}</text>')
     keys, x = [], 44
     for c, _, legend in SIZES:
         keys.append(f'<rect x="{x}" y="62" width="12" height="9" rx="2" class="blk {c}"/>'
@@ -275,27 +280,28 @@ def ledger(p):
   aria-labelledby="t d">
   <title id="t">What got merged</title>
   <desc id="d">{total} merged upstream pull requests across {FACTS['projects']} projects:
-    {escape('; '.join(f'{g} {len(b)}' for g, b in LEDGER))}. By changed lines: {sizes}.</desc>
+    {escape('; '.join(f'{g} {len(b)}' for g, _, b in LEDGER))}. By changed lines: {sizes}.</desc>
   <defs>{GRAIN.format(g=p['grain'])}</defs>
   <style>
     .kicker {{ font: 500 12px {MONO}; fill: {p['muted']}; letter-spacing: 2.6px; }}
     .motto {{ font: italic 400 16px {SERIF}; fill: {p['ink']}; }}
     .legend {{ font: 400 11px {MONO}; fill: {p['muted']}; }}
+    .note {{ font: 400 12px {MONO}; fill: {p['muted']}; }}
     .area {{ font: 600 14px {MONO}; fill: {p['ink']}; }}
     .cnt {{ font: 600 14px {MONO}; fill: {p['ink']}; }}
     .blk.l {{ fill: {p['seal']}; }}
     .blk.m {{ fill: {p['ink']}; fill-opacity: .78; }}
     .blk.s {{ fill: {p['ink']}; fill-opacity: .28; }}
-    .pop {{ transform-box: fill-box; transform-origin: center; animation: pop .35s cubic-bezier(.3,1.5,.5,1) both; }}
-    @keyframes pop {{ from {{ opacity: 0; transform: scale(.4); }} to {{ opacity: 1; transform: none; }} }}
+    .grow {{ transform-box: fill-box; transform-origin: left center; animation: grow .6s cubic-bezier(.3,1.2,.5,1) both; }}
+    @keyframes grow {{ from {{ opacity: 0; transform: scaleX(0); }} to {{ opacity: 1; transform: none; }} }}
     {REDUCE}
   </style>
   {frame(p, w, h)}
-  <text x="44" y="46" class="kicker">WHAT GOT MERGED, BY IMPACT</text>
+  <text x="44" y="46" class="kicker">WHAT GOT MERGED, BY PROJECT</text>
   <text x="836" y="46" class="motto" text-anchor="end">{total} PRs · {FACTS['projects']} projects</text>
   {''.join(keys)}
   {''.join(rows)}
-  <text x="44" y="{foot}" class="legend">Self-scored: how bad the bug was x how many users it reached, up to 12.</text>
+  <text x="44" y="{foot}" class="legend">The {TOP} projects with the most merges, then the rest. \u2605 = the project's GitHub stars.</text>
 </svg>
 """
 
@@ -303,7 +309,7 @@ def ledger(p):
 def readme():
     total = len(PRS)
     top = f"{FACTS['aibrix']} in vLLM AIBrix and {FACTS['xinference']} in Xinference"
-    groups = ", ".join(f"{g.replace('&', 'and').lower()} {len(b)}" for g, b in LEDGER)
+    groups = ", ".join(f"{g} {len(b)}" for g, _, b in LEDGER)
     query = "author:Jackmeson1 is:pr is:merged " + " ".join(f"repo:{r}" for r in sorted(REPO_COUNTS))
     link = f"https://github.com/search?q={quote_plus(query)}&type=pullrequests&s=created&o=desc"
     return f"""<picture>
