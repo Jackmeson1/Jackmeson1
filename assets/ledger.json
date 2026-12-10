@@ -2583,30 +2583,110 @@
    "title": "[Bug] Respect each remote embedding deployment's request policy",
    "lines": 144,
    "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1436,
+   "merged": "2026-12-10",
+   "title": "Avoid intermediate overflow in molecular distance-edge descriptors",
+   "lines": 29,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1437,
+   "merged": "2026-12-10",
+   "title": "Read the full Hermann-Mauguin symbol from CIF files",
+   "lines": 31,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1442,
+   "merged": "2026-12-10",
+   "title": "Write tetrahedral atom parity to CML",
+   "lines": 87,
+   "size": "S"
+  },
+  {
+   "repo": "fonttools/fonttools",
+   "number": 4518,
+   "merged": "2026-12-10",
+   "title": "[CFF2ToCFF] Select a CFF-compatible FDSelect format on downgrade",
+   "lines": 80,
+   "size": "S"
+  },
+  {
+   "repo": "lballabio/QuantLib",
+   "number": 3171,
+   "merged": "2026-12-10",
+   "title": "Observe cash flows in floating-rate bonds",
+   "lines": 319,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5284,
+   "merged": "2026-12-10",
+   "title": "fix(namegen): fit generated image names to filesystem component limits",
+   "lines": 461,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5286,
+   "merged": "2026-12-10",
+   "title": "fix(styles): separate style text in metadata templates",
+   "lines": 69,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5287,
+   "merged": "2026-12-10",
+   "title": "fix(api): return 404 for missing extra network details",
+   "lines": 40,
+   "size": "S"
+  },
+  {
+   "repo": "vllm-project/semantic-router",
+   "number": 8444,
+   "merged": "2026-12-10",
+   "title": "[Bug] Reject malformed rate-limit providers during config load",
+   "lines": 163,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6410,
+   "merged": "2026-12-10",
+   "title": "fix(image): give SD 1.5 and SDXL separate canny ControlNet caches",
+   "lines": 303,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 2976,
-  "LMCache/LMCache": 12606,
-  "cdk/cdk": 614,
+  "Ephemeral-AI-Lab/layerfs": 2981,
+  "LMCache/LMCache": 12617,
+  "cdk/cdk": 615,
   "fonttools/fonttools": 5357,
-  "gazebosim/gz-sim": 1611,
-  "gpustack/gpustack": 6206,
-  "hao-ai-lab/FastVideo": 4883,
-  "lballabio/QuantLib": 7867,
-  "modelcontextprotocol/go-sdk": 5458,
-  "morluto/rea": 494522,
-  "neuronsimulator/nrn": 571,
-  "opensandbox-group/OpenSandbox": 18287,
+  "gazebosim/gz-sim": 1614,
+  "gpustack/gpustack": 6211,
+  "hao-ai-lab/FastVideo": 4884,
+  "lballabio/QuantLib": 7889,
+  "modelcontextprotocol/go-sdk": 5462,
+  "morluto/rea": 495596,
+  "neuronsimulator/nrn": 572,
+  "opensandbox-group/OpenSandbox": 18329,
   "punkpeye/fastmcp": 3292,
-  "sqlfluff/sqlfluff": 10051,
-  "superradcompany/microsandbox": 9388,
+  "sqlfluff/sqlfluff": 10055,
+  "superradcompany/microsandbox": 9402,
   "temporalio/sdk-python": 1267,
   "vladmandic/sdnext": 7396,
-  "vllm-project/aibrix": 5239,
-  "vllm-project/guidellm": 1840,
-  "vllm-project/semantic-router": 6675,
-  "vllm-project/vllm": 98559,
-  "xorbitsai/inference": 9713
+  "vllm-project/aibrix": 5242,
+  "vllm-project/guidellm": 1841,
+  "vllm-project/semantic-router": 6679,
+  "vllm-project/vllm": 98617,
+  "xorbitsai/inference": 9716
  }
 }
