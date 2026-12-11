@@ -2663,30 +2663,118 @@
    "title": "fix(image): give SD 1.5 and SDXL separate canny ControlNet caches",
    "lines": 303,
    "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1441,
+   "merged": "2026-12-11",
+   "title": "Read PubChem's PC-Compounds ASN text",
+   "lines": 585,
+   "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1443,
+   "merged": "2026-12-11",
+   "title": "Read the CIF 1.1 atom type symbol",
+   "lines": 71,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1444,
+   "merged": "2026-12-11",
+   "title": "Close permutation groups on insertion",
+   "lines": 127,
+   "size": "M"
+  },
+  {
+   "repo": "lballabio/QuantLib",
+   "number": 3077,
+   "merged": "2026-12-11",
+   "title": "Safeguard finite-difference Newton-safe convergence",
+   "lines": 262,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5289,
+   "merged": "2026-12-11",
+   "title": "fix(infotext): preserve prompts containing parameter keywords",
+   "lines": 108,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5290,
+   "merged": "2026-12-11",
+   "title": "fix(infotext): restore clip skip from metadata",
+   "lines": 37,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5291,
+   "merged": "2026-12-11",
+   "title": "fix(upscale): return exact target dimensions",
+   "lines": 88,
+   "size": "S"
+  },
+  {
+   "repo": "vllm-project/semantic-router",
+   "number": 8510,
+   "merged": "2026-12-11",
+   "title": "[Bug] Round x-ratelimit-reset up to a whole second",
+   "lines": 28,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6416,
+   "merged": "2026-12-11",
+   "title": "fix(image): omit unavailable ControlNets from model versions",
+   "lines": 293,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6423,
+   "merged": "2026-12-11",
+   "title": "fix(llm): include tool definitions in DeepSeek-V3.2-Exp Transformers prompts",
+   "lines": 609,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6428,
+   "merged": "2026-12-11",
+   "title": "fix(llm): keep absolute GGUF projectors out of hub downloads",
+   "lines": 117,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 2981,
-  "LMCache/LMCache": 12617,
+  "Ephemeral-AI-Lab/layerfs": 2982,
+  "LMCache/LMCache": 12624,
   "cdk/cdk": 615,
-  "fonttools/fonttools": 5357,
+  "fonttools/fonttools": 5361,
   "gazebosim/gz-sim": 1614,
-  "gpustack/gpustack": 6211,
+  "gpustack/gpustack": 6216,
   "hao-ai-lab/FastVideo": 4884,
-  "lballabio/QuantLib": 7889,
-  "modelcontextprotocol/go-sdk": 5462,
-  "morluto/rea": 495596,
-  "neuronsimulator/nrn": 572,
-  "opensandbox-group/OpenSandbox": 18329,
-  "punkpeye/fastmcp": 3292,
-  "sqlfluff/sqlfluff": 10055,
-  "superradcompany/microsandbox": 9402,
-  "temporalio/sdk-python": 1267,
-  "vladmandic/sdnext": 7396,
-  "vllm-project/aibrix": 5242,
-  "vllm-project/guidellm": 1841,
-  "vllm-project/semantic-router": 6679,
-  "vllm-project/vllm": 98617,
-  "xorbitsai/inference": 9716
+  "lballabio/QuantLib": 7894,
+  "modelcontextprotocol/go-sdk": 5466,
+  "morluto/rea": 496595,
+  "neuronsimulator/nrn": 573,
+  "opensandbox-group/OpenSandbox": 18381,
+  "punkpeye/fastmcp": 3293,
+  "sqlfluff/sqlfluff": 10056,
+  "superradcompany/microsandbox": 9414,
+  "temporalio/sdk-python": 1268,
+  "vladmandic/sdnext": 7395,
+  "vllm-project/aibrix": 5246,
+  "vllm-project/guidellm": 1843,
+  "vllm-project/semantic-router": 6686,
+  "vllm-project/vllm": 98676,
+  "xorbitsai/inference": 9717
  }
 }
