@@ -2751,30 +2751,54 @@
    "title": "fix(llm): keep absolute GGUF projectors out of hub downloads",
    "lines": 117,
    "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6431,
+   "merged": "2026-12-12",
+   "title": "fix(image): protect built-in ControlNet caches from custom models",
+   "lines": 636,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6439,
+   "merged": "2026-12-12",
+   "title": "fix(api): return 400 for boolean abort durations and JSON depth errors",
+   "lines": 25,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6443,
+   "merged": "2026-12-12",
+   "title": "fix(api): reject invalid chat template kwargs before dispatch",
+   "lines": 90,
+   "size": "S"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 2982,
-  "LMCache/LMCache": 12624,
+  "Ephemeral-AI-Lab/layerfs": 3062,
+  "LMCache/LMCache": 12625,
   "cdk/cdk": 615,
   "fonttools/fonttools": 5361,
-  "gazebosim/gz-sim": 1614,
-  "gpustack/gpustack": 6216,
-  "hao-ai-lab/FastVideo": 4884,
-  "lballabio/QuantLib": 7894,
-  "modelcontextprotocol/go-sdk": 5466,
-  "morluto/rea": 496595,
+  "gazebosim/gz-sim": 1615,
+  "gpustack/gpustack": 6217,
+  "hao-ai-lab/FastVideo": 4886,
+  "lballabio/QuantLib": 7899,
+  "modelcontextprotocol/go-sdk": 5467,
+  "morluto/rea": 497334,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18381,
+  "opensandbox-group/OpenSandbox": 18392,
   "punkpeye/fastmcp": 3293,
-  "sqlfluff/sqlfluff": 10056,
-  "superradcompany/microsandbox": 9414,
-  "temporalio/sdk-python": 1268,
-  "vladmandic/sdnext": 7395,
-  "vllm-project/aibrix": 5246,
-  "vllm-project/guidellm": 1843,
-  "vllm-project/semantic-router": 6686,
-  "vllm-project/vllm": 98676,
-  "xorbitsai/inference": 9717
+  "sqlfluff/sqlfluff": 10059,
+  "superradcompany/microsandbox": 9422,
+  "temporalio/sdk-python": 1269,
+  "vladmandic/sdnext": 7396,
+  "vllm-project/aibrix": 5247,
+  "vllm-project/guidellm": 1844,
+  "vllm-project/semantic-router": 6695,
+  "vllm-project/vllm": 98723,
+  "xorbitsai/inference": 9718
  }
 }
