@@ -2775,30 +2775,102 @@
    "title": "fix(api): reject invalid chat template kwargs before dispatch",
    "lines": 90,
    "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1446,
+   "merged": "2026-12-13",
+   "title": "Exclude labelled hydrogens from the BCUT matrix",
+   "lines": 95,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1447,
+   "merged": "2026-12-13",
+   "title": "Write stored fractional coordinates in ShelXWriter",
+   "lines": 75,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1448,
+   "merged": "2026-12-13",
+   "title": "Write crystal space groups to CML",
+   "lines": 84,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1449,
+   "merged": "2026-12-13",
+   "title": "Preserve Hu-Xu symmetry for alkyne carbons",
+   "lines": 37,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1457,
+   "merged": "2026-12-13",
+   "title": "Require heavy neighbors for splittable bonds",
+   "lines": 53,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1459,
+   "merged": "2026-12-13",
+   "title": "Write Hu-Xu mixed bond-order cases as explicit pairs",
+   "lines": 20,
+   "size": "S"
+  },
+  {
+   "repo": "vllm-project/semantic-router",
+   "number": 8659,
+   "merged": "2026-12-13",
+   "title": "[Bug] Clamp available tokens at zero in overdrawn local buckets",
+   "lines": 82,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6454,
+   "merged": "2026-12-13",
+   "title": "fix(embedding): isolate unknown Sentence Transformers prompt names",
+   "lines": 55,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6466,
+   "merged": "2026-12-13",
+   "title": "fix(transformers): send usage totals in batched chat streams",
+   "lines": 144,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3062,
-  "LMCache/LMCache": 12625,
-  "cdk/cdk": 615,
+  "Ephemeral-AI-Lab/layerfs": 3197,
+  "LMCache/LMCache": 12629,
+  "cdk/cdk": 616,
   "fonttools/fonttools": 5361,
-  "gazebosim/gz-sim": 1615,
-  "gpustack/gpustack": 6217,
-  "hao-ai-lab/FastVideo": 4886,
+  "gazebosim/gz-sim": 1616,
+  "gpustack/gpustack": 6219,
+  "hao-ai-lab/FastVideo": 4888,
   "lballabio/QuantLib": 7899,
-  "modelcontextprotocol/go-sdk": 5467,
-  "morluto/rea": 497334,
-  "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18392,
+  "modelcontextprotocol/go-sdk": 5470,
+  "morluto/rea": 498270,
+  "neuronsimulator/nrn": 574,
+  "opensandbox-group/OpenSandbox": 18403,
   "punkpeye/fastmcp": 3293,
   "sqlfluff/sqlfluff": 10059,
-  "superradcompany/microsandbox": 9422,
+  "superradcompany/microsandbox": 9428,
   "temporalio/sdk-python": 1269,
-  "vladmandic/sdnext": 7396,
-  "vllm-project/aibrix": 5247,
-  "vllm-project/guidellm": 1844,
-  "vllm-project/semantic-router": 6695,
-  "vllm-project/vllm": 98723,
-  "xorbitsai/inference": 9718
+  "vladmandic/sdnext": 7397,
+  "vllm-project/aibrix": 5249,
+  "vllm-project/guidellm": 1846,
+  "vllm-project/semantic-router": 6701,
+  "vllm-project/vllm": 98799,
+  "xorbitsai/inference": 9719
  }
 }
