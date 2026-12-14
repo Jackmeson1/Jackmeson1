@@ -2826,6 +2826,14 @@
   },
   {
    "repo": "vllm-project/semantic-router",
+   "number": 8421,
+   "merged": "2026-12-13",
+   "title": "[Bug] Preserve escaped path segments in deployment and embedding URLs",
+   "lines": 117,
+   "size": "M"
+  },
+  {
+   "repo": "vllm-project/semantic-router",
    "number": 8659,
    "merged": "2026-12-13",
    "title": "[Bug] Clamp available tokens at zero in overdrawn local buckets",
@@ -2847,30 +2855,94 @@
    "title": "fix(transformers): send usage totals in batched chat streams",
    "lines": 144,
    "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1458,
+   "merged": "2026-12-14",
+   "title": "Use formal charge for terminal =N in Hu-Xu partitioning",
+   "lines": 37,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1461,
+   "merged": "2026-12-14",
+   "title": "Ignore unreachable distances in Hu-Xu partitioning",
+   "lines": 42,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1463,
+   "merged": "2026-12-14",
+   "title": "Handle unbonded non-hydrogen atoms in the aromatic proton descriptor",
+   "lines": 21,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1464,
+   "merged": "2026-12-14",
+   "title": "Preserve the input molecule in IPAtomicHOSEDescriptor",
+   "lines": 99,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1466,
+   "merged": "2026-12-14",
+   "title": "Fix reversed wU and wD wedges in CXSMILES",
+   "lines": 22,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1467,
+   "merged": "2026-12-14",
+   "title": "Isolate the InChI tautomer skeleton from the input molecule",
+   "lines": 51,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6489,
+   "merged": "2026-12-14",
+   "title": "fix(image): bound overtaking in Diffusers batch admission",
+   "lines": 158,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6497,
+   "merged": "2026-12-14",
+   "title": "fix(embedding): return 400 for invalid EmbeddingGemma 2 dimensions",
+   "lines": 57,
+   "size": "S"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3197,
-  "LMCache/LMCache": 12629,
+  "Ephemeral-AI-Lab/layerfs": 3255,
+  "LMCache/LMCache": 12636,
   "cdk/cdk": 616,
-  "fonttools/fonttools": 5361,
+  "fonttools/fonttools": 5364,
   "gazebosim/gz-sim": 1616,
-  "gpustack/gpustack": 6219,
-  "hao-ai-lab/FastVideo": 4888,
-  "lballabio/QuantLib": 7899,
-  "modelcontextprotocol/go-sdk": 5470,
-  "morluto/rea": 498270,
+  "gpustack/gpustack": 6229,
+  "hao-ai-lab/FastVideo": 4891,
+  "lballabio/QuantLib": 7906,
+  "modelcontextprotocol/go-sdk": 5472,
+  "morluto/rea": 499427,
   "neuronsimulator/nrn": 574,
-  "opensandbox-group/OpenSandbox": 18403,
+  "opensandbox-group/OpenSandbox": 18428,
   "punkpeye/fastmcp": 3293,
-  "sqlfluff/sqlfluff": 10059,
-  "superradcompany/microsandbox": 9428,
+  "sqlfluff/sqlfluff": 10061,
+  "superradcompany/microsandbox": 9444,
   "temporalio/sdk-python": 1269,
-  "vladmandic/sdnext": 7397,
-  "vllm-project/aibrix": 5249,
-  "vllm-project/guidellm": 1846,
-  "vllm-project/semantic-router": 6701,
-  "vllm-project/vllm": 98799,
-  "xorbitsai/inference": 9719
+  "vladmandic/sdnext": 7396,
+  "vllm-project/aibrix": 5251,
+  "vllm-project/guidellm": 1850,
+  "vllm-project/semantic-router": 6707,
+  "vllm-project/vllm": 98833,
+  "xorbitsai/inference": 9723
  }
 }
