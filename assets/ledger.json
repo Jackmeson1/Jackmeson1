@@ -3063,30 +3063,86 @@
    "title": "fix(embedding): truncate structured Sentence Transformers text",
    "lines": 371,
    "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1472,
+   "merged": "2026-12-16",
+   "title": "Stop adding implicit hydrogens to sulfur trioxide",
+   "lines": 16,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1473,
+   "merged": "2026-12-16",
+   "title": "Escape CXSMILES polymer subscripts and data Sgroup fields",
+   "lines": 61,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5306,
+   "merged": "2026-12-16",
+   "title": "fix(image): save jxl at quality 100",
+   "lines": 45,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5307,
+   "merged": "2026-12-16",
+   "title": "fix(metadata): respect exif text encodings",
+   "lines": 129,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5308,
+   "merged": "2026-12-16",
+   "title": "fix(api): read TIFF infotext in POST png-info",
+   "lines": 129,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5309,
+   "merged": "2026-12-16",
+   "title": "fix(api): report frozen option writes as rejected",
+   "lines": 55,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6528,
+   "merged": "2026-12-16",
+   "title": "fix(image): validate Diffusers batching options before caching",
+   "lines": 143,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3274,
-  "LMCache/LMCache": 12642,
+  "Ephemeral-AI-Lab/layerfs": 3286,
+  "LMCache/LMCache": 12645,
   "cdk/cdk": 616,
-  "fonttools/fonttools": 5365,
-  "gazebosim/gz-sim": 1617,
-  "gpustack/gpustack": 6234,
-  "hao-ai-lab/FastVideo": 4891,
-  "lballabio/QuantLib": 7908,
-  "modelcontextprotocol/go-sdk": 5477,
-  "morluto/rea": 500587,
-  "neuronsimulator/nrn": 574,
-  "opensandbox-group/OpenSandbox": 18461,
+  "fonttools/fonttools": 5366,
+  "gazebosim/gz-sim": 1621,
+  "gpustack/gpustack": 6236,
+  "hao-ai-lab/FastVideo": 4893,
+  "lballabio/QuantLib": 7913,
+  "modelcontextprotocol/go-sdk": 5481,
+  "morluto/rea": 501458,
+  "neuronsimulator/nrn": 573,
+  "opensandbox-group/OpenSandbox": 18478,
   "punkpeye/fastmcp": 3294,
-  "sqlfluff/sqlfluff": 10063,
-  "superradcompany/microsandbox": 9457,
-  "temporalio/sdk-python": 1269,
-  "vladmandic/sdnext": 7397,
-  "vllm-project/aibrix": 5252,
-  "vllm-project/guidellm": 1857,
-  "vllm-project/semantic-router": 6715,
-  "vllm-project/vllm": 98900,
-  "xorbitsai/inference": 9722
+  "sqlfluff/sqlfluff": 10062,
+  "superradcompany/microsandbox": 9465,
+  "temporalio/sdk-python": 1270,
+  "vladmandic/sdnext": 7398,
+  "vllm-project/aibrix": 5258,
+  "vllm-project/guidellm": 1858,
+  "vllm-project/semantic-router": 6726,
+  "vllm-project/vllm": 98946,
+  "xorbitsai/inference": 9725
  }
 }
