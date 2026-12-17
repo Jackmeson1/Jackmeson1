@@ -3081,6 +3081,22 @@
    "size": "S"
   },
   {
+   "repo": "cdk/cdk",
+   "number": 1474,
+   "merged": "2026-12-16",
+   "title": "Accept empty trailing fields of CXSMILES polymer Sgroups",
+   "lines": 28,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1475,
+   "merged": "2026-12-16",
+   "title": "Use four single bonds for the S.onyl.charged atom type",
+   "lines": 25,
+   "size": "S"
+  },
+  {
    "repo": "vladmandic/sdnext",
    "number": 5306,
    "merged": "2026-12-16",
@@ -3119,30 +3135,103 @@
    "title": "fix(image): validate Diffusers batching options before caching",
    "lines": 143,
    "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1478,
+   "merged": "2026-12-17",
+   "title": "Keep explicit single bonds when kekulizing",
+   "lines": 54,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1479,
+   "merged": "2026-12-17",
+   "title": "Scale the 2D E/Z cutoff with the median bond length",
+   "lines": 41,
+   "size": "S"
+  },
+  {
+   "repo": "livekit/agents",
+   "number": 9236,
+   "merged": "2026-12-17",
+   "title": "fix(voice): run on_exit once when the session closes during a handoff",
+   "lines": 39,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5311,
+   "merged": "2026-12-17",
+   "title": "fix(hashes): invalidate cached hashes when file mtimes change",
+   "lines": 76,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5312,
+   "merged": "2026-12-17",
+   "title": "fix(api): accept jxl, avif, and jp2 in image path routes",
+   "lines": 88,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5313,
+   "merged": "2026-12-17",
+   "title": "fix(image): resolve the default image format at save time",
+   "lines": 40,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5314,
+   "merged": "2026-12-17",
+   "title": "fix(api): check relative upload paths under the data directory",
+   "lines": 102,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6533,
+   "merged": "2026-12-17",
+   "title": "fix(transformers): group sliding-window prefill rows by chunk length",
+   "lines": 202,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6544,
+   "merged": "2026-12-17",
+   "title": "fix(embedding): isolate non-positive Sentence Transformers batch sizes",
+   "lines": 66,
+   "size": "S"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3286,
-  "LMCache/LMCache": 12645,
+  "Ephemeral-AI-Lab/layerfs": 3291,
+  "LMCache/LMCache": 12649,
   "cdk/cdk": 616,
   "fonttools/fonttools": 5366,
-  "gazebosim/gz-sim": 1621,
-  "gpustack/gpustack": 6236,
+  "gazebosim/gz-sim": 1622,
+  "gpustack/gpustack": 6244,
   "hao-ai-lab/FastVideo": 4893,
-  "lballabio/QuantLib": 7913,
-  "modelcontextprotocol/go-sdk": 5481,
-  "morluto/rea": 501458,
+  "lballabio/QuantLib": 7917,
+  "livekit/agents": 15619,
+  "modelcontextprotocol/go-sdk": 5485,
+  "morluto/rea": 502346,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18478,
-  "punkpeye/fastmcp": 3294,
+  "opensandbox-group/OpenSandbox": 18492,
+  "punkpeye/fastmcp": 3293,
   "sqlfluff/sqlfluff": 10062,
-  "superradcompany/microsandbox": 9465,
+  "superradcompany/microsandbox": 9473,
   "temporalio/sdk-python": 1270,
-  "vladmandic/sdnext": 7398,
-  "vllm-project/aibrix": 5258,
-  "vllm-project/guidellm": 1858,
-  "vllm-project/semantic-router": 6726,
-  "vllm-project/vllm": 98946,
+  "vladmandic/sdnext": 7399,
+  "vllm-project/aibrix": 5260,
+  "vllm-project/guidellm": 1859,
+  "vllm-project/semantic-router": 6738,
+  "vllm-project/vllm": 99014,
   "xorbitsai/inference": 9725
  }
 }
