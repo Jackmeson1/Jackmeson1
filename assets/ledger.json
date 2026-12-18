@@ -3153,6 +3153,30 @@
    "size": "S"
   },
   {
+   "repo": "cdk/cdk",
+   "number": 1481,
+   "merged": "2026-12-17",
+   "title": "Use the absolute distance in StereoTool.allCoplanar",
+   "lines": 19,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1482,
+   "merged": "2026-12-17",
+   "title": "Grow the length buffer in GeometryUtil.getBondLengthMedian",
+   "lines": 33,
+   "size": "S"
+  },
+  {
+   "repo": "huggingface/speech-to-speech",
+   "number": 995,
+   "merged": "2026-12-17",
+   "title": "Show the correct Faster Whisper model default in CLI help",
+   "lines": 3,
+   "size": "S"
+  },
+  {
    "repo": "livekit/agents",
    "number": 9236,
    "merged": "2026-12-17",
@@ -3207,31 +3231,80 @@
    "title": "fix(embedding): isolate non-positive Sentence Transformers batch sizes",
    "lines": 66,
    "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5317,
+   "merged": "2026-12-18",
+   "title": "fix(resize): preserve black padding for outpaint",
+   "lines": 65,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5318,
+   "merged": "2026-12-18",
+   "title": "fix(image): preserve pixels when a side is shorter than a tile",
+   "lines": 28,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5319,
+   "merged": "2026-12-18",
+   "title": "fix(styles): extract all prompt comments",
+   "lines": 55,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5320,
+   "merged": "2026-12-18",
+   "title": "fix(lora): key cached hashes by file path",
+   "lines": 123,
+   "size": "M"
+  },
+  {
+   "repo": "vllm-project/aibrix",
+   "number": 3303,
+   "merged": "2026-12-18",
+   "title": "[Bug] Keep the metric files of running engines when the runtime restarts",
+   "lines": 93,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6547,
+   "merged": "2026-12-18",
+   "title": "fix(image): reject invalid Diffusers batching timeouts",
+   "lines": 43,
+   "size": "S"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3291,
-  "LMCache/LMCache": 12649,
-  "cdk/cdk": 616,
-  "fonttools/fonttools": 5366,
-  "gazebosim/gz-sim": 1622,
-  "gpustack/gpustack": 6244,
-  "hao-ai-lab/FastVideo": 4893,
-  "lballabio/QuantLib": 7917,
-  "livekit/agents": 15619,
-  "modelcontextprotocol/go-sdk": 5485,
-  "morluto/rea": 502346,
+  "Ephemeral-AI-Lab/layerfs": 3302,
+  "LMCache/LMCache": 12657,
+  "cdk/cdk": 615,
+  "fonttools/fonttools": 5367,
+  "gazebosim/gz-sim": 1625,
+  "gpustack/gpustack": 6250,
+  "hao-ai-lab/FastVideo": 4896,
+  "huggingface/speech-to-speech": 13985,
+  "lballabio/QuantLib": 7932,
+  "livekit/agents": 15633,
+  "modelcontextprotocol/go-sdk": 5487,
+  "morluto/rea": 503447,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18492,
+  "opensandbox-group/OpenSandbox": 18517,
   "punkpeye/fastmcp": 3293,
   "sqlfluff/sqlfluff": 10062,
-  "superradcompany/microsandbox": 9473,
-  "temporalio/sdk-python": 1270,
-  "vladmandic/sdnext": 7399,
-  "vllm-project/aibrix": 5260,
+  "superradcompany/microsandbox": 9484,
+  "temporalio/sdk-python": 1271,
+  "vladmandic/sdnext": 7400,
+  "vllm-project/aibrix": 5262,
   "vllm-project/guidellm": 1859,
-  "vllm-project/semantic-router": 6738,
-  "vllm-project/vllm": 99014,
-  "xorbitsai/inference": 9725
+  "vllm-project/semantic-router": 6763,
+  "vllm-project/vllm": 99078,
+  "xorbitsai/inference": 9730
  }
 }
