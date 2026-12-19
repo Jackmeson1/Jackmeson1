@@ -3233,6 +3233,38 @@
    "size": "S"
   },
   {
+   "repo": "cdk/cdk",
+   "number": 1487,
+   "merged": "2026-12-18",
+   "title": "Return false from StereoTool.isOctahedral when isSquarePlanar fails",
+   "lines": 17,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1488,
+   "merged": "2026-12-18",
+   "title": "Require 2D coordinates in GeometryUtil.get2DCenter(Iterator)",
+   "lines": 26,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1490,
+   "merged": "2026-12-18",
+   "title": "Look up PDB monomers on the resolved strand",
+   "lines": 49,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1491,
+   "merged": "2026-12-18",
+   "title": "Preserve exocyclic double-bond stereo in aromatic SMILES",
+   "lines": 72,
+   "size": "S"
+  },
+  {
    "repo": "vladmandic/sdnext",
    "number": 5317,
    "merged": "2026-12-18",
@@ -3279,32 +3311,48 @@
    "title": "fix(image): reject invalid Diffusers batching timeouts",
    "lines": 43,
    "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6562,
+   "merged": "2026-12-19",
+   "title": "fix(embedding): reject empty flat Qwen3-VL video frame lists",
+   "lines": 236,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6568,
+   "merged": "2026-12-19",
+   "title": "fix(image): stop admitting requests after the batching control loop fails",
+   "lines": 274,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3302,
-  "LMCache/LMCache": 12657,
+  "Ephemeral-AI-Lab/layerfs": 3313,
+  "LMCache/LMCache": 12662,
   "cdk/cdk": 615,
-  "fonttools/fonttools": 5367,
-  "gazebosim/gz-sim": 1625,
-  "gpustack/gpustack": 6250,
-  "hao-ai-lab/FastVideo": 4896,
-  "huggingface/speech-to-speech": 13985,
-  "lballabio/QuantLib": 7932,
-  "livekit/agents": 15633,
-  "modelcontextprotocol/go-sdk": 5487,
-  "morluto/rea": 503447,
+  "fonttools/fonttools": 5368,
+  "gazebosim/gz-sim": 1627,
+  "gpustack/gpustack": 6254,
+  "hao-ai-lab/FastVideo": 4898,
+  "huggingface/speech-to-speech": 13987,
+  "lballabio/QuantLib": 7941,
+  "livekit/agents": 15747,
+  "modelcontextprotocol/go-sdk": 5488,
+  "morluto/rea": 504326,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18517,
+  "opensandbox-group/OpenSandbox": 18526,
   "punkpeye/fastmcp": 3293,
-  "sqlfluff/sqlfluff": 10062,
-  "superradcompany/microsandbox": 9484,
-  "temporalio/sdk-python": 1271,
+  "sqlfluff/sqlfluff": 10067,
+  "superradcompany/microsandbox": 9489,
+  "temporalio/sdk-python": 1272,
   "vladmandic/sdnext": 7400,
   "vllm-project/aibrix": 5262,
   "vllm-project/guidellm": 1859,
-  "vllm-project/semantic-router": 6763,
-  "vllm-project/vllm": 99078,
+  "vllm-project/semantic-router": 6774,
+  "vllm-project/vllm": 99130,
   "xorbitsai/inference": 9730
  }
 }
