@@ -3313,6 +3313,62 @@
    "size": "S"
   },
   {
+   "repo": "cdk/cdk",
+   "number": 1493,
+   "merged": "2026-12-19",
+   "title": "Preserve atomic numbers when assigning force-field types",
+   "lines": 51,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1494,
+   "merged": "2026-12-19",
+   "title": "Compare whole RInChI groups to choose the reaction direction",
+   "lines": 52,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5322,
+   "merged": "2026-12-19",
+   "title": "fix(api): apply the img2img background fill to transparent init images",
+   "lines": 109,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5323,
+   "merged": "2026-12-19",
+   "title": "fix(infotext): preserve literal quotes in restored prompts",
+   "lines": 65,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5324,
+   "merged": "2026-12-19",
+   "title": "fix(outpaint): preserve the final content row and column",
+   "lines": 43,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5325,
+   "merged": "2026-12-19",
+   "title": "fix(api): return 400 for unknown upscaler names on the extras routes",
+   "lines": 156,
+   "size": "M"
+  },
+  {
+   "repo": "vllm-project/semantic-router",
+   "number": 9087,
+   "merged": "2026-12-19",
+   "title": "[Bug] Fix stale vector store counts after overlapping detaches",
+   "lines": 247,
+   "size": "M"
+  },
+  {
    "repo": "xorbitsai/inference",
    "number": 6562,
    "merged": "2026-12-19",
@@ -3327,32 +3383,48 @@
    "title": "fix(image): stop admitting requests after the batching control loop fails",
    "lines": 274,
    "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6634,
+   "merged": "2026-12-20",
+   "title": "fix(embedding): isolate unsupported Sentence Transformers sparse output",
+   "lines": 69,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6637,
+   "merged": "2026-12-20",
+   "title": "fix(decision): validate batching options before caching",
+   "lines": 142,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3313,
-  "LMCache/LMCache": 12662,
+  "Ephemeral-AI-Lab/layerfs": 3333,
+  "LMCache/LMCache": 12667,
   "cdk/cdk": 615,
-  "fonttools/fonttools": 5368,
-  "gazebosim/gz-sim": 1627,
-  "gpustack/gpustack": 6254,
-  "hao-ai-lab/FastVideo": 4898,
-  "huggingface/speech-to-speech": 13987,
-  "lballabio/QuantLib": 7941,
-  "livekit/agents": 15747,
-  "modelcontextprotocol/go-sdk": 5488,
-  "morluto/rea": 504326,
+  "fonttools/fonttools": 5370,
+  "gazebosim/gz-sim": 1628,
+  "gpustack/gpustack": 6259,
+  "hao-ai-lab/FastVideo": 4899,
+  "huggingface/speech-to-speech": 13990,
+  "lballabio/QuantLib": 7943,
+  "livekit/agents": 15844,
+  "modelcontextprotocol/go-sdk": 5491,
+  "morluto/rea": 505138,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18526,
+  "opensandbox-group/OpenSandbox": 18531,
   "punkpeye/fastmcp": 3293,
-  "sqlfluff/sqlfluff": 10067,
-  "superradcompany/microsandbox": 9489,
-  "temporalio/sdk-python": 1272,
-  "vladmandic/sdnext": 7400,
+  "sqlfluff/sqlfluff": 10068,
+  "superradcompany/microsandbox": 9503,
+  "temporalio/sdk-python": 1273,
+  "vladmandic/sdnext": 7404,
   "vllm-project/aibrix": 5262,
   "vllm-project/guidellm": 1859,
-  "vllm-project/semantic-router": 6774,
-  "vllm-project/vllm": 99130,
-  "xorbitsai/inference": 9730
+  "vllm-project/semantic-router": 6797,
+  "vllm-project/vllm": 99179,
+  "xorbitsai/inference": 9733
  }
 }
