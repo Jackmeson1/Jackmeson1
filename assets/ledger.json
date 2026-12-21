@@ -3385,6 +3385,70 @@
    "size": "M"
   },
   {
+   "repo": "cdk/cdk",
+   "number": 1495,
+   "merged": "2026-12-20",
+   "title": "Keep implicit hydrogens on radicals with an explicit MDL valence",
+   "lines": 67,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1496,
+   "merged": "2026-12-20",
+   "title": "Place ligands tetrahedrally at four-coordinate centres with double bonds",
+   "lines": 32,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1497,
+   "merged": "2026-12-20",
+   "title": "Preserve V3000 query bond orders and topology",
+   "lines": 131,
+   "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1498,
+   "merged": "2026-12-20",
+   "title": "Write PDB charges as digit then sign",
+   "lines": 44,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5327,
+   "merged": "2026-12-20",
+   "title": "fix(metadata): preserve tabs in exif infotext",
+   "lines": 32,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5328,
+   "merged": "2026-12-20",
+   "title": "fix(namegen): expand image hash tokens for modes jpeg cannot encode",
+   "lines": 58,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5329,
+   "merged": "2026-12-20",
+   "title": "fix(cli): allow grid creation without a system font",
+   "lines": 126,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5330,
+   "merged": "2026-12-20",
+   "title": "fix(postprocess): clamp oversized pixelart blocks to the shorter image side",
+   "lines": 99,
+   "size": "S"
+  },
+  {
    "repo": "xorbitsai/inference",
    "number": 6634,
    "merged": "2026-12-20",
@@ -3399,32 +3463,120 @@
    "title": "fix(decision): validate batching options before caching",
    "lines": 142,
    "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6662,
+   "merged": "2026-12-20",
+   "title": "fix(image): unblock queued calls when forward collection fails",
+   "lines": 178,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6669,
+   "merged": "2026-12-20",
+   "title": "fix(embedding): isolate corrupt WeMM-Embedding-Omni videos from batched text",
+   "lines": 301,
+   "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1499,
+   "merged": "2026-12-21",
+   "title": "Type ester carbonyl oxygens as O.2 in Mol2 output",
+   "lines": 52,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1500,
+   "merged": "2026-12-21",
+   "title": "Apply pharmacophore angle constraints to matched atom triples",
+   "lines": 225,
+   "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1501,
+   "merged": "2026-12-21",
+   "title": "Write the molecule title as the Mol2 name when there is no ID",
+   "lines": 66,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1502,
+   "merged": "2026-12-21",
+   "title": "Write double-or-aromatic query bonds as V2000 type 7",
+   "lines": 36,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5331,
+   "merged": "2026-12-21",
+   "title": "fix(cli): use the platform endpoint for sdapi info",
+   "lines": 43,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5332,
+   "merged": "2026-12-21",
+   "title": "fix(vae): match supported suffixes case-insensitively on refresh",
+   "lines": 99,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5333,
+   "merged": "2026-12-21",
+   "title": "fix(logger): serialize buffered log records as json",
+   "lines": 93,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5334,
+   "merged": "2026-12-21",
+   "title": "fix(cli): stop reporting successful interrupts as errors",
+   "lines": 96,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6694,
+   "merged": "2026-12-21",
+   "title": "fix(benchmark): measure each requested long-context prompt once",
+   "lines": 301,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3333,
-  "LMCache/LMCache": 12667,
+  "Ephemeral-AI-Lab/layerfs": 3350,
+  "LMCache/LMCache": 12673,
   "cdk/cdk": 615,
-  "fonttools/fonttools": 5370,
-  "gazebosim/gz-sim": 1628,
-  "gpustack/gpustack": 6259,
-  "hao-ai-lab/FastVideo": 4899,
-  "huggingface/speech-to-speech": 13990,
-  "lballabio/QuantLib": 7943,
-  "livekit/agents": 15844,
-  "modelcontextprotocol/go-sdk": 5491,
-  "morluto/rea": 505138,
+  "fonttools/fonttools": 5371,
+  "gazebosim/gz-sim": 1630,
+  "gpustack/gpustack": 6266,
+  "hao-ai-lab/FastVideo": 4900,
+  "huggingface/speech-to-speech": 13996,
+  "lballabio/QuantLib": 7947,
+  "livekit/agents": 15936,
+  "modelcontextprotocol/go-sdk": 5490,
+  "morluto/rea": 506225,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18531,
+  "opensandbox-group/OpenSandbox": 18547,
   "punkpeye/fastmcp": 3293,
   "sqlfluff/sqlfluff": 10068,
-  "superradcompany/microsandbox": 9503,
+  "superradcompany/microsandbox": 9520,
   "temporalio/sdk-python": 1273,
-  "vladmandic/sdnext": 7404,
+  "vladmandic/sdnext": 7403,
   "vllm-project/aibrix": 5262,
-  "vllm-project/guidellm": 1859,
-  "vllm-project/semantic-router": 6797,
-  "vllm-project/vllm": 99179,
-  "xorbitsai/inference": 9733
+  "vllm-project/guidellm": 1861,
+  "vllm-project/semantic-router": 6822,
+  "vllm-project/vllm": 99255,
+  "xorbitsai/inference": 9737
  }
 }
