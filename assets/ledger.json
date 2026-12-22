@@ -3513,6 +3513,14 @@
    "size": "S"
   },
   {
+   "repo": "gazebosim/gz-sim",
+   "number": 4284,
+   "merged": "2026-12-21",
+   "title": "JointTrajectoryController: honor the requested trajectory start time",
+   "lines": 262,
+   "size": "M"
+  },
+  {
    "repo": "vladmandic/sdnext",
    "number": 5331,
    "merged": "2026-12-21",
@@ -3551,32 +3559,129 @@
    "title": "fix(benchmark): measure each requested long-context prompt once",
    "lines": 301,
    "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6698,
+   "merged": "2026-12-21",
+   "title": "fix(embedding): return 400 for unknown Jina task names",
+   "lines": 66,
+   "size": "S"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9899,
+   "merged": "2026-12-22",
+   "title": "perf(services/memcached): disable Nagle for small TCP requests",
+   "lines": 6,
+   "size": "S"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9901,
+   "merged": "2026-12-22",
+   "title": "fix(services/cacache): report write_can_empty",
+   "lines": 11,
+   "size": "S"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9903,
+   "merged": "2026-12-22",
+   "title": "fix(services/sftp): report write_can_empty",
+   "lines": 20,
+   "size": "S"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9905,
+   "merged": "2026-12-22",
+   "title": "fix(bindings/python): accept negative sizes in file reads",
+   "lines": 88,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1504,
+   "merged": "2026-12-22",
+   "title": "Rebuild quadruple bonds from molecule signatures",
+   "lines": 15,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1506,
+   "merged": "2026-12-22",
+   "title": "Use the residue type to look up TAE amino-acid values",
+   "lines": 64,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1507,
+   "merged": "2026-12-22",
+   "title": "Include two-coordinate aromatic C+ and C- in Kekulé matching",
+   "lines": 32,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5342,
+   "merged": "2026-12-22",
+   "title": "fix(api): match the cmd-flags port schema to its parsed integer value",
+   "lines": 41,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5343,
+   "merged": "2026-12-22",
+   "title": "fix(gallery): refresh cached thumbnails when files or size settings change",
+   "lines": 47,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6704,
+   "merged": "2026-12-22",
+   "title": "fix(embedding): keep equal-valued options of different types in separate batch groups",
+   "lines": 70,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6706,
+   "merged": "2026-12-22",
+   "title": "fix(image): halve concurrency once per OOM in a fused forward",
+   "lines": 139,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3350,
-  "LMCache/LMCache": 12673,
+  "Ephemeral-AI-Lab/layerfs": 3372,
+  "LMCache/LMCache": 12677,
+  "apache/opendal": 5578,
   "cdk/cdk": 615,
-  "fonttools/fonttools": 5371,
-  "gazebosim/gz-sim": 1630,
-  "gpustack/gpustack": 6266,
-  "hao-ai-lab/FastVideo": 4900,
+  "fonttools/fonttools": 5372,
+  "gazebosim/gz-sim": 1634,
+  "gpustack/gpustack": 6275,
+  "hao-ai-lab/FastVideo": 4899,
   "huggingface/speech-to-speech": 13996,
-  "lballabio/QuantLib": 7947,
-  "livekit/agents": 15936,
-  "modelcontextprotocol/go-sdk": 5490,
-  "morluto/rea": 506225,
+  "lballabio/QuantLib": 7949,
+  "livekit/agents": 15977,
+  "modelcontextprotocol/go-sdk": 5495,
+  "morluto/rea": 507341,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18547,
-  "punkpeye/fastmcp": 3293,
-  "sqlfluff/sqlfluff": 10068,
-  "superradcompany/microsandbox": 9520,
-  "temporalio/sdk-python": 1273,
-  "vladmandic/sdnext": 7403,
-  "vllm-project/aibrix": 5262,
-  "vllm-project/guidellm": 1861,
-  "vllm-project/semantic-router": 6822,
-  "vllm-project/vllm": 99255,
-  "xorbitsai/inference": 9737
+  "opensandbox-group/OpenSandbox": 18565,
+  "punkpeye/fastmcp": 3294,
+  "sqlfluff/sqlfluff": 10073,
+  "superradcompany/microsandbox": 9548,
+  "temporalio/sdk-python": 1272,
+  "vladmandic/sdnext": 7408,
+  "vllm-project/aibrix": 5263,
+  "vllm-project/guidellm": 1867,
+  "vllm-project/semantic-router": 6852,
+  "vllm-project/vllm": 99333,
+  "xorbitsai/inference": 9741
  }
 }
