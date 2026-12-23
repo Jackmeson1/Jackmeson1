@@ -3625,6 +3625,14 @@
    "size": "S"
   },
   {
+   "repo": "cdk/cdk",
+   "number": 1509,
+   "merged": "2026-12-22",
+   "title": "Distinguish PDB residues by insertion code",
+   "lines": 47,
+   "size": "S"
+  },
+  {
    "repo": "vladmandic/sdnext",
    "number": 5342,
    "merged": "2026-12-22",
@@ -3655,33 +3663,73 @@
    "title": "fix(image): halve concurrency once per OOM in a fused forward",
    "lines": 139,
    "size": "M"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9921,
+   "merged": "2026-12-23",
+   "title": "fix(bindings/dotnet): reject embedded NUL characters before native string conversion",
+   "lines": 107,
+   "size": "M"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1510,
+   "merged": "2026-12-23",
+   "title": "Apply shared PDB CONECT records to every model",
+   "lines": 438,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6720,
+   "merged": "2026-12-23",
+   "title": "fix(transformers): prevent fp16 overflow during temperature scaling",
+   "lines": 119,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6728,
+   "merged": "2026-12-23",
+   "title": "fix(api): preserve Responses output item completion order",
+   "lines": 179,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6730,
+   "merged": "2026-12-23",
+   "title": "fix(logging): keep daily+size archive suffixes increasing",
+   "lines": 125,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3372,
-  "LMCache/LMCache": 12677,
-  "apache/opendal": 5578,
+  "Ephemeral-AI-Lab/layerfs": 3401,
+  "LMCache/LMCache": 12684,
+  "apache/opendal": 5579,
   "cdk/cdk": 615,
-  "fonttools/fonttools": 5372,
-  "gazebosim/gz-sim": 1634,
-  "gpustack/gpustack": 6275,
-  "hao-ai-lab/FastVideo": 4899,
-  "huggingface/speech-to-speech": 13996,
-  "lballabio/QuantLib": 7949,
-  "livekit/agents": 15977,
-  "modelcontextprotocol/go-sdk": 5495,
-  "morluto/rea": 507341,
+  "fonttools/fonttools": 5376,
+  "gazebosim/gz-sim": 1636,
+  "gpustack/gpustack": 6282,
+  "hao-ai-lab/FastVideo": 4901,
+  "huggingface/speech-to-speech": 14004,
+  "lballabio/QuantLib": 7956,
+  "livekit/agents": 16001,
+  "modelcontextprotocol/go-sdk": 5500,
+  "morluto/rea": 508416,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18565,
+  "opensandbox-group/OpenSandbox": 18582,
   "punkpeye/fastmcp": 3294,
-  "sqlfluff/sqlfluff": 10073,
-  "superradcompany/microsandbox": 9548,
-  "temporalio/sdk-python": 1272,
-  "vladmandic/sdnext": 7408,
-  "vllm-project/aibrix": 5263,
-  "vllm-project/guidellm": 1867,
-  "vllm-project/semantic-router": 6852,
-  "vllm-project/vllm": 99333,
-  "xorbitsai/inference": 9741
+  "sqlfluff/sqlfluff": 10072,
+  "superradcompany/microsandbox": 9564,
+  "temporalio/sdk-python": 1274,
+  "vladmandic/sdnext": 7412,
+  "vllm-project/aibrix": 5266,
+  "vllm-project/guidellm": 1869,
+  "vllm-project/semantic-router": 6876,
+  "vllm-project/vllm": 99386,
+  "xorbitsai/inference": 9746
  }
 }
