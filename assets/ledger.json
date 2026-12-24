@@ -3681,6 +3681,78 @@
    "size": "M"
   },
   {
+   "repo": "cdk/cdk",
+   "number": 1512,
+   "merged": "2026-12-23",
+   "title": "Read formal charges from PDB atom records",
+   "lines": 63,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1513,
+   "merged": "2026-12-23",
+   "title": "Assign MMFF94 charges to thiolates and C(=S)[S-] groups",
+   "lines": 69,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1514,
+   "merged": "2026-12-23",
+   "title": "Preserve unknown atoms when reading PDB files",
+   "lines": 28,
+   "size": "S"
+  },
+  {
+   "repo": "opensandbox-group/OpenSandbox",
+   "number": 3860,
+   "merged": "2026-12-23",
+   "title": "fix(sdk-go): omit zero modes from permission and mkdir requests",
+   "lines": 61,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5347,
+   "merged": "2026-12-23",
+   "title": "fix(image): honor image quality in advanced lossy webp",
+   "lines": 26,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5348,
+   "merged": "2026-12-23",
+   "title": "fix(image): keep non-latin-1 prompts in advanced png saves",
+   "lines": 37,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5349,
+   "merged": "2026-12-23",
+   "title": "fix(api): keep the current checkpoint when lookup fails",
+   "lines": 89,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5350,
+   "merged": "2026-12-23",
+   "title": "fix(api): accept json objects in the log endpoint",
+   "lines": 28,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6715,
+   "merged": "2026-12-23",
+   "title": "fix(audio): preserve short Confucius4-R2T2 auto transcripts",
+   "lines": 131,
+   "size": "M"
+  },
+  {
    "repo": "xorbitsai/inference",
    "number": 6720,
    "merged": "2026-12-23",
@@ -3703,33 +3775,137 @@
    "title": "fix(logging): keep daily+size archive suffixes increasing",
    "lines": 125,
    "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6733,
+   "merged": "2026-12-23",
+   "title": "fix(benchmark): handle zero token usage in non-streaming stats",
+   "lines": 47,
+   "size": "S"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9978,
+   "merged": "2026-12-24",
+   "title": "fix(services/webdav): preserve combined read preconditions on successful responses",
+   "lines": 168,
+   "size": "M"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9980,
+   "merged": "2026-12-24",
+   "title": "fix(dev): emit the registered MiniMoka scheme in Java and .NET configs",
+   "lines": 36,
+   "size": "S"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9986,
+   "merged": "2026-12-24",
+   "title": "fix(bindings/cpp): reject directories when opening synchronous readers",
+   "lines": 49,
+   "size": "S"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 9988,
+   "merged": "2026-12-24",
+   "title": "fix(bindings/dotnet): return copied bytes before fetching the next chunk",
+   "lines": 51,
+   "size": "S"
+  },
+  {
+   "repo": "cdk/cdk",
+   "number": 1515,
+   "merged": "2026-12-24",
+   "title": "Honor V2000 query hydrogen counts",
+   "lines": 105,
+   "size": "M"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5357,
+   "merged": "2026-12-24",
+   "title": "fix(cli): preserve exif in txt2img output",
+   "lines": 52,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5358,
+   "merged": "2026-12-24",
+   "title": "fix(gallery): preserve thumbnail validation status codes",
+   "lines": 55,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5359,
+   "merged": "2026-12-24",
+   "title": "fix(dlss): use float32 for superres on cpu",
+   "lines": 45,
+   "size": "S"
+  },
+  {
+   "repo": "vladmandic/sdnext",
+   "number": 5360,
+   "merged": "2026-12-24",
+   "title": "fix(dlss): return 422 for invalid operation selections",
+   "lines": 68,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6736,
+   "merged": "2026-12-24",
+   "title": "fix(transformers): honor stops on the first legacy batch token",
+   "lines": 246,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6751,
+   "merged": "2026-12-24",
+   "title": "fix(ocr): preserve ordinary text during LaTeX post-processing",
+   "lines": 59,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6753,
+   "merged": "2026-12-24",
+   "title": "fix(image): enable the SD WebUI workflow for built-in SD 1.5 and SDXL",
+   "lines": 184,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3401,
-  "LMCache/LMCache": 12684,
-  "apache/opendal": 5579,
+  "Ephemeral-AI-Lab/layerfs": 3425,
+  "LMCache/LMCache": 12686,
+  "apache/opendal": 5581,
   "cdk/cdk": 615,
-  "fonttools/fonttools": 5376,
-  "gazebosim/gz-sim": 1636,
-  "gpustack/gpustack": 6282,
+  "fonttools/fonttools": 5378,
+  "gazebosim/gz-sim": 1638,
+  "gpustack/gpustack": 6286,
   "hao-ai-lab/FastVideo": 4901,
   "huggingface/speech-to-speech": 14004,
-  "lballabio/QuantLib": 7956,
-  "livekit/agents": 16001,
-  "modelcontextprotocol/go-sdk": 5500,
-  "morluto/rea": 508416,
+  "lballabio/QuantLib": 7962,
+  "livekit/agents": 16020,
+  "modelcontextprotocol/go-sdk": 5504,
+  "morluto/rea": 509438,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18582,
-  "punkpeye/fastmcp": 3294,
-  "sqlfluff/sqlfluff": 10072,
-  "superradcompany/microsandbox": 9564,
-  "temporalio/sdk-python": 1274,
+  "opensandbox-group/OpenSandbox": 18603,
+  "punkpeye/fastmcp": 3295,
+  "sqlfluff/sqlfluff": 10075,
+  "superradcompany/microsandbox": 9583,
+  "temporalio/sdk-python": 1275,
   "vladmandic/sdnext": 7412,
-  "vllm-project/aibrix": 5266,
-  "vllm-project/guidellm": 1869,
-  "vllm-project/semantic-router": 6876,
-  "vllm-project/vllm": 99386,
-  "xorbitsai/inference": 9746
+  "vllm-project/aibrix": 5269,
+  "vllm-project/guidellm": 1875,
+  "vllm-project/semantic-router": 6892,
+  "vllm-project/vllm": 99508,
+  "xorbitsai/inference": 9749
  }
 }
