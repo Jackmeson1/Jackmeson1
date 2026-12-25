@@ -3825,6 +3825,30 @@
    "size": "M"
   },
   {
+   "repo": "cdk/cdk",
+   "number": 1517,
+   "merged": "2026-12-24",
+   "title": "Apply automatic rebonding to every PDB model",
+   "lines": 196,
+   "size": "M"
+  },
+  {
+   "repo": "hao-ai-lab/FastVideo",
+   "number": 2148,
+   "merged": "2026-12-24",
+   "title": "[bugfix] Accept list-valued custom sigmas in the Wan FlowUniPC scheduler",
+   "lines": 22,
+   "size": "S"
+  },
+  {
+   "repo": "hao-ai-lab/FastVideo",
+   "number": 2163,
+   "merged": "2026-12-24",
+   "title": "[bugfix] Send a streaming error for an invalid initial_image",
+   "lines": 56,
+   "size": "S"
+  },
+  {
    "repo": "vladmandic/sdnext",
    "number": 5357,
    "merged": "2026-12-24",
@@ -3879,33 +3903,81 @@
    "title": "fix(image): enable the SD WebUI workflow for built-in SD 1.5 and SDXL",
    "lines": 184,
    "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6778,
+   "merged": "2026-12-24",
+   "title": "fix(llm): preserve checkpoint chat templates during custom auto-registration",
+   "lines": 82,
+   "size": "S"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 10103,
+   "merged": "2026-12-25",
+   "title": "fix(services/fs): prevent data loss and duplication on append retries",
+   "lines": 182,
+   "size": "M"
+  },
+  {
+   "repo": "apache/opendal",
+   "number": 10112,
+   "merged": "2026-12-25",
+   "title": "fix(services/webdav): reject endpoint queries and fragments",
+   "lines": 35,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6769,
+   "merged": "2026-12-25",
+   "title": "fix(metrics): record streaming request duration and failures at completion",
+   "lines": 837,
+   "size": "M"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6799,
+   "merged": "2026-12-25",
+   "title": "fix(autostart): preserve explicit CPU placement across restarts",
+   "lines": 77,
+   "size": "S"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "number": 6801,
+   "merged": "2026-12-25",
+   "title": "fix(audio): use a WAV container for non-streaming PCM conversion",
+   "lines": 31,
+   "size": "S"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3425,
-  "LMCache/LMCache": 12686,
-  "apache/opendal": 5581,
-  "cdk/cdk": 615,
-  "fonttools/fonttools": 5378,
-  "gazebosim/gz-sim": 1638,
-  "gpustack/gpustack": 6286,
-  "hao-ai-lab/FastVideo": 4901,
-  "huggingface/speech-to-speech": 14004,
-  "lballabio/QuantLib": 7962,
-  "livekit/agents": 16020,
-  "modelcontextprotocol/go-sdk": 5504,
-  "morluto/rea": 509438,
+  "Ephemeral-AI-Lab/layerfs": 3436,
+  "LMCache/LMCache": 12695,
+  "apache/opendal": 5584,
+  "cdk/cdk": 616,
+  "fonttools/fonttools": 5381,
+  "gazebosim/gz-sim": 1639,
+  "gpustack/gpustack": 6288,
+  "hao-ai-lab/FastVideo": 4906,
+  "huggingface/speech-to-speech": 14007,
+  "lballabio/QuantLib": 7965,
+  "livekit/agents": 16036,
+  "modelcontextprotocol/go-sdk": 5509,
+  "morluto/rea": 510361,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18603,
+  "opensandbox-group/OpenSandbox": 18615,
   "punkpeye/fastmcp": 3295,
-  "sqlfluff/sqlfluff": 10075,
-  "superradcompany/microsandbox": 9583,
+  "sqlfluff/sqlfluff": 10077,
+  "superradcompany/microsandbox": 9593,
   "temporalio/sdk-python": 1275,
-  "vladmandic/sdnext": 7412,
-  "vllm-project/aibrix": 5269,
+  "vladmandic/sdnext": 7414,
+  "vllm-project/aibrix": 5270,
   "vllm-project/guidellm": 1875,
-  "vllm-project/semantic-router": 6892,
-  "vllm-project/vllm": 99508,
+  "vllm-project/semantic-router": 6915,
+  "vllm-project/vllm": 99561,
   "xorbitsai/inference": 9749
  }
 }
