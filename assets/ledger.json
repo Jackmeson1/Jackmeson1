@@ -3929,6 +3929,14 @@
    "size": "S"
   },
   {
+   "repo": "neuronsimulator/nrn",
+   "number": 3936,
+   "merged": "2026-12-25",
+   "title": "Check object identity when transposing a Matrix",
+   "lines": 45,
+   "size": "S"
+  },
+  {
    "repo": "xorbitsai/inference",
    "number": 6769,
    "merged": "2026-12-25",
@@ -3951,33 +3959,49 @@
    "title": "fix(audio): use a WAV container for non-streaming PCM conversion",
    "lines": 31,
    "size": "S"
+  },
+  {
+   "repo": "neuronsimulator/nrn",
+   "number": 3938,
+   "merged": "2026-12-26",
+   "title": "Return orthogonal eigenvectors from Matrix.symmeig",
+   "lines": 39,
+   "size": "S"
+  },
+  {
+   "repo": "neuronsimulator/nrn",
+   "number": 3943,
+   "merged": "2026-12-26",
+   "title": "Use the window end when building Vector.medfltr windows",
+   "lines": 116,
+   "size": "M"
   }
  ],
  "stars": {
-  "Ephemeral-AI-Lab/layerfs": 3436,
-  "LMCache/LMCache": 12695,
-  "apache/opendal": 5584,
+  "Ephemeral-AI-Lab/layerfs": 3462,
+  "LMCache/LMCache": 12701,
+  "apache/opendal": 5586,
   "cdk/cdk": 616,
   "fonttools/fonttools": 5381,
   "gazebosim/gz-sim": 1639,
-  "gpustack/gpustack": 6288,
-  "hao-ai-lab/FastVideo": 4906,
-  "huggingface/speech-to-speech": 14007,
-  "lballabio/QuantLib": 7965,
-  "livekit/agents": 16036,
-  "modelcontextprotocol/go-sdk": 5509,
-  "morluto/rea": 510361,
+  "gpustack/gpustack": 6289,
+  "hao-ai-lab/FastVideo": 4922,
+  "huggingface/speech-to-speech": 14015,
+  "lballabio/QuantLib": 7969,
+  "livekit/agents": 16049,
+  "modelcontextprotocol/go-sdk": 5511,
+  "morluto/rea": 511196,
   "neuronsimulator/nrn": 573,
-  "opensandbox-group/OpenSandbox": 18615,
+  "opensandbox-group/OpenSandbox": 18627,
   "punkpeye/fastmcp": 3295,
-  "sqlfluff/sqlfluff": 10077,
-  "superradcompany/microsandbox": 9593,
+  "sqlfluff/sqlfluff": 10079,
+  "superradcompany/microsandbox": 9600,
   "temporalio/sdk-python": 1275,
-  "vladmandic/sdnext": 7414,
-  "vllm-project/aibrix": 5270,
-  "vllm-project/guidellm": 1875,
-  "vllm-project/semantic-router": 6915,
-  "vllm-project/vllm": 99561,
-  "xorbitsai/inference": 9749
+  "vladmandic/sdnext": 7415,
+  "vllm-project/aibrix": 5274,
+  "vllm-project/guidellm": 1876,
+  "vllm-project/semantic-router": 6940,
+  "vllm-project/vllm": 99624,
+  "xorbitsai/inference": 9751
  }
 }
